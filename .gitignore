@@ -1,0 +1,4 @@
+# Local SQLite database created by database/db.py.
+database/resolvex.db
+__pycache__/
+*.py[cod]
