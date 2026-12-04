@@ -93,7 +93,9 @@ an array of canonical category names.
 `init_db()` seeds Examination Cell, Scholarship Office, Attendance Office,
 Accounts Office, Hostel Office, Admissions Office, and College Service Desk.
 Their `example.edu` addresses are demonstration placeholders, not actual
-college contact details.
+college contact details. The College Service Desk handles `college_contacts`;
+`college_service_desk` is also accepted as a department code and resolves to
+that same database department record.
 
 ### `audit_logs`
 
@@ -273,20 +275,39 @@ create_ticket(
 
 Returns the inserted ticket dictionary with all `tickets` columns. If
 `assigned_department` is omitted, the category is routed by matching the
-seeded department's `categories_handled`. Categories are normalized to
-lowercase with underscores; unknown categories without an explicit valid
-department raise `ValueError`. Invalid language or status values also raise
-`ValueError`.
+seeded department's `categories_handled`. The known domain categories are
+`examination`, `scholarship`, `attendance`, `fees`, `hostel`, `admission`, and
+`college_contacts`. Recognized aliases are normalized to their canonical
+domain category. An empty category, `unknown`, or any other unrecognized
+category is stored as `general` and routes by default to the College Service
+Desk. The `college_contacts` category remains distinct and also routes to the
+College Service Desk. Pass `assigned_department="college_service_desk"` to
+route explicitly to that department; the saved `assigned_department` value is
+the database name `"College Service Desk"`. Invalid language or status values,
+or an unknown explicit department, raise `ValueError`.
 
 ```python
 get_tickets(
     status: Optional[str] = None,
+    page: int = 1,
+    limit: int = 10,
     db_path: Union[str, Path] = DEFAULT_DB_PATH,
-) -> List[Dict[str, Any]]
+) -> Dict[str, Any]
 ```
 
-Returns ticket dictionaries ordered by ID; with `status`, only tickets in
-that allowed state are returned. Without a status, all tickets are returned.
+Returns a dictionary with exactly two keys: `"tickets"` is the current page's
+list of ticket dictionaries, ordered by ascending ID, and `"total"` is the
+number of all matching tickets before pagination. `status` is an optional
+allowed ticket status and applies to both the rows and total count. `page` is
+1-based and must be at least `1`; `limit` must be between `1` and `100`.
+Invalid page or limit values raise `ValueError`. The row offset is
+`(page - 1) * limit`.
+
+```python
+page_result = get_tickets(status="open", page=1, limit=10)
+tickets = page_result["tickets"]
+total_matching_tickets = page_result["total"]
+```
 
 ```python
 get_ticket_by_id(
@@ -325,7 +346,18 @@ ticket = create_ticket(
     status="escalated",
     escalation_reason="Needs staff identity verification.",
 )
+fallback_ticket = create_ticket(
+    conversation_id=conversation_id,
+    category="unknown",
+    description="A request with an unrecognized category.",
+)
+# fallback_ticket["category"] == "general"
+# fallback_ticket["assigned_department"] == "College Service Desk"
 ticket = update_ticket(ticket["id"], status="in_progress")
+ticket = update_ticket(
+    ticket["id"],
+    assigned_department="college_service_desk",
+)
 ```
 
 ### Write and read audit events
