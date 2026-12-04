@@ -1,5 +1,24 @@
+from contextlib import asynccontextmanager
+from pathlib import Path
+import sys
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
+
+from app.routers import audit, tickets
+from database.db import init_db
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    """Safely initialize SQLite schema and seeded departments on startup."""
+    init_db()
+    yield
+
 
 app = FastAPI(
     title="ResolveX API",
@@ -8,6 +27,7 @@ app = FastAPI(
         "an AI-powered multilingual service resolution agent."
     ),
     version="0.1.0",
+    lifespan=lifespan,
 )
 
 # Allow requests from the local React + Vite frontend dev server.
@@ -18,6 +38,9 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+app.include_router(tickets.router)
+app.include_router(audit.router)
 
 
 @app.get("/api/health", tags=["Health"])
