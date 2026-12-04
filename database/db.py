@@ -42,6 +42,18 @@ _CATEGORY_ALIASES = {
     "contact": "college_contacts",
     "contacts": "college_contacts",
 }
+_KNOWN_TICKET_CATEGORIES = {
+    "examination",
+    "scholarship",
+    "attendance",
+    "fees",
+    "hostel",
+    "admission",
+    "college_contacts",
+}
+_DEPARTMENT_CODES = {
+    "college_service_desk": "College Service Desk",
+}
 _ALLOWED_LANGUAGES = {item.value for item in Language}
 _ALLOWED_TICKET_STATUSES = {item.value for item in TicketStatus}
 _ALLOWED_CHAT_STATUSES = {item.value for item in ChatResolutionStatus}
@@ -227,12 +239,14 @@ def _department_for_category(
 def _validate_department(
     department: str,
     connection: sqlite3.Connection,
-) -> None:
+) -> str:
+    department = _DEPARTMENT_CODES.get(department.strip().casefold(), department)
     row = connection.execute(
         "SELECT 1 FROM departments WHERE name = ?", (department,)
     ).fetchone()
     if row is None:
         raise ValueError("Unknown department: {}".format(department))
+    return department
 
 
 def create_ticket(
@@ -245,24 +259,21 @@ def create_ticket(
     escalation_reason: Optional[str] = None,
     db_path: Union[str, Path] = DEFAULT_DB_PATH,
 ) -> Dict[str, Any]:
-    """Create and route a ticket; unmapped categories must be assigned explicitly."""
-    if not category.strip():
-        raise ValueError("category must not be empty")
+    """Create a ticket, routing unknown categories to the College Service Desk."""
+    normalized_category = _canonical_category(category)
+    if normalized_category not in _KNOWN_TICKET_CATEGORIES:
+        normalized_category = "general"
     _validate_choice(preferred_language, _ALLOWED_LANGUAGES, "preferred_language")
     _validate_choice(status, _ALLOWED_TICKET_STATUSES, "status")
     with closing(_connect(db_path)) as connection, connection:
         department = (
             assigned_department
             if assigned_department is not None
-            else _department_for_category(category, connection)
+            else _department_for_category(normalized_category, connection)
         )
         if department is None:
-            raise ValueError(
-                "No department is configured for category {!r}; provide assigned_department".format(
-                    category
-                )
-            )
-        _validate_department(department, connection)
+            department = "college_service_desk"
+        department = _validate_department(department, connection)
         cursor = connection.execute(
             """
             INSERT INTO tickets
@@ -272,7 +283,7 @@ def create_ticket(
             """,
             (
                 conversation_id,
-                _canonical_category(category),
+                normalized_category,
                 description,
                 preferred_language,
                 status,
@@ -288,18 +299,40 @@ def create_ticket(
 
 def get_tickets(
     status: Optional[str] = None,
+    page: int = 1,
+    limit: int = 10,
     db_path: Union[str, Path] = DEFAULT_DB_PATH,
-) -> List[Dict[str, Any]]:
-    """Return tickets, optionally filtered by an allowed lifecycle status."""
+) -> Dict[str, Any]:
+    """Return one page of tickets and the total matching the optional status."""
+    if page < 1:
+        raise ValueError("page must be at least 1")
+    if limit < 1 or limit > 100:
+        raise ValueError("limit must be between 1 and 100")
     _validate_choice(status, _ALLOWED_TICKET_STATUSES, "status")
+    offset = (page - 1) * limit
     with closing(_connect(db_path)) as connection, connection:
         if status is None:
-            rows = connection.execute("SELECT * FROM tickets ORDER BY id").fetchall()
-        else:
+            total = connection.execute(
+                "SELECT COUNT(*) FROM tickets"
+            ).fetchone()[0]
             rows = connection.execute(
-                "SELECT * FROM tickets WHERE status = ? ORDER BY id", (status,)
+                "SELECT * FROM tickets ORDER BY id ASC LIMIT ? OFFSET ?",
+                (limit, offset),
             ).fetchall()
-    return [dict(row) for row in rows]
+        else:
+            total = connection.execute(
+                "SELECT COUNT(*) FROM tickets WHERE status = ?", (status,)
+            ).fetchone()[0]
+            rows = connection.execute(
+                """
+                SELECT * FROM tickets
+                WHERE status = ?
+                ORDER BY id ASC
+                LIMIT ? OFFSET ?
+                """,
+                (status, limit, offset),
+            ).fetchall()
+    return {"tickets": [dict(row) for row in rows], "total": total}
 
 
 def get_ticket_by_id(
@@ -329,7 +362,7 @@ def update_ticket(
         if existing is None:
             raise LookupError("Ticket {} does not exist".format(ticket_id))
         if assigned_department is not None:
-            _validate_department(assigned_department, connection)
+            assigned_department = _validate_department(assigned_department, connection)
         new_status = status if status is not None else existing["status"]
         new_department = (
             assigned_department
