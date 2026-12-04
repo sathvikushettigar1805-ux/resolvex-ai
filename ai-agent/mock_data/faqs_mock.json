@@ -1,0 +1,408 @@
+[
+  {
+    "id": "mock_faq_001",
+    "category": "examination",
+    "title": "[DEMO] Downloading examination hall tickets",
+    "question": "Where can I download my examination hall ticket?",
+    "answer": "[DEMO DATA] In this demonstration, examination hall tickets are released on the student portal once exam registration is verified. Confirm your name and course code on the ticket, and contact the Examination Cell if any detail is missing or incorrect.",
+    "keywords": ["hall ticket", "admit card", "exam ticket", "ಹಾಲ್ ಟಿಕೆಟ್", "ಪ್ರವೇಶ ಪತ್ರ", "हॉल टिकट", "प्रवेश पत्र"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Downloading examination hall tickets",
+        "question": "Where can I download my examination hall ticket?",
+        "answer": "[DEMO DATA] In this demonstration, examination hall tickets are released on the student portal once exam registration is verified. Confirm your name and course code on the ticket, and contact the Examination Cell if any detail is missing or incorrect."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಪರೀಕ್ಷಾ ಹಾಲ್ ಟಿಕೆಟ್ ಡೌನ್‌ಲೋಡ್",
+        "question": "ನನ್ನ ಪರೀಕ್ಷೆಯ ಹಾಲ್ ಟಿಕೆಟ್ ಅನ್ನು ಎಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಪರೀಕ್ಷಾ ನೋಂದಣಿ ದೃಢಪಟ್ಟ ನಂತರ ವಿದ್ಯಾರ್ಥಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಹಾಲ್ ಟಿಕೆಟ್ ಲಭ್ಯವಾಗುತ್ತದೆ. ನಿಮ್ಮ ಹೆಸರು ಮತ್ತು ಕೋರ್ಸ್ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ; ದೋಷವಿದ್ದರೆ ಪರೀಕ್ಷಾ ವಿಭಾಗವನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] परीक्षा हॉल टिकट डाउनलोड करना",
+        "question": "मैं अपना परीक्षा हॉल टिकट कहाँ से डाउनलोड कर सकता हूँ?",
+        "answer": "[डेमो डेटा] परीक्षा पंजीकरण की पुष्टि के बाद छात्र पोर्टल पर हॉल टिकट उपलब्ध होता है। अपना नाम और पाठ्यक्रम विवरण जाँचें; त्रुटि होने पर परीक्षा विभाग से संपर्क करें।"
+      }
+    },
+    "source": "Demo Examination Policy Guide (mock)",
+    "reference": "mock_examination_hall_ticket",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_002",
+    "category": "examination",
+    "title": "[DEMO] Examination timetable and results",
+    "question": "Where can I check the examination timetable and results?",
+    "answer": "[DEMO DATA] Official examination timetables and results are published on the student portal and college notice board. Verify your semester and program code before following a schedule, and contact the Examination Cell for discrepancies.",
+    "keywords": ["exam timetable", "exam schedule", "results", "internal exam", "ಪರೀಕ್ಷಾ ವೇಳಾಪಟ್ಟಿ", "ಫಲಿತಾಂಶ", "परीक्षा समय-सारणी", "परिणाम"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Examination timetable and results",
+        "question": "Where can I check the examination timetable and results?",
+        "answer": "[DEMO DATA] Official examination timetables and results are published on the student portal and college notice board. Verify your semester and program code before following a schedule, and contact the Examination Cell for discrepancies."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಪರೀಕ್ಷಾ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಫಲಿತಾಂಶ",
+        "question": "ಪರೀಕ್ಷಾ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಫಲಿತಾಂಶವನ್ನು ಎಲ್ಲಿ ಪರಿಶೀಲಿಸಬಹುದು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅಧಿಕೃತ ಪರೀಕ್ಷಾ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಫಲಿತಾಂಶಗಳನ್ನು ವಿದ್ಯಾರ್ಥಿ ಪೋರ್ಟಲ್ ಮತ್ತು ಕಾಲೇಜು ಸೂಚನಾ ಫಲಕದಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಗುತ್ತದೆ. ವ್ಯತ್ಯಾಸವಿದ್ದರೆ ಪರೀಕ್ಷಾ ವಿಭಾಗವನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] परीक्षा समय-सारणी और परिणाम",
+        "question": "परीक्षा समय-सारणी और परिणाम कहाँ देख सकते हैं?",
+        "answer": "[डेमो डेटा] आधिकारिक परीक्षा समय-सारणी और परिणाम छात्र पोर्टल और कॉलेज सूचना पट्ट पर प्रकाशित किए जाते हैं। विसंगति होने पर परीक्षा विभाग से संपर्क करें।"
+      }
+    },
+    "source": "Demo Examination Policy Guide (mock)",
+    "reference": "mock_examination_timetable_results",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_003",
+    "category": "scholarship",
+    "title": "[DEMO] Scholarship eligibility and application",
+    "question": "How do I find scholarships and apply?",
+    "answer": "[DEMO DATA] Review the current scholarship notice on the student portal for scheme eligibility, required documents, and official application links. Submit applications only through verified scheme portals before the stated deadline; the Scholarship Office can clarify steps.",
+    "keywords": ["scholarship", "financial aid", "apply", "eligibility", "ವಿದ್ಯಾರ್ಥಿವೇತನ", "ಆರ್ಥಿಕ ನೆರವು", "छात्रवृत्ति", "वित्तीय सहायता"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Scholarship eligibility and application",
+        "question": "How do I find scholarships and apply?",
+        "answer": "[DEMO DATA] Review the current scholarship notice on the student portal for scheme eligibility, required documents, and official application links. Submit applications only through verified scheme portals before the stated deadline; the Scholarship Office can clarify steps."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ",
+        "question": "ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ಹೇಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅರ್ಹತೆ, ಅಗತ್ಯ ದಾಖಲೆಗಳು ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕಗಳಿಗಾಗಿ ವಿದ್ಯಾರ್ಥಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿರುವ ಪ್ರಸ್ತುತ ವಿದ್ಯಾರ್ಥಿವೇತನ ಪ್ರಕಟಣೆಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಸಹಾಯಕ್ಕಾಗಿ ವಿದ್ಯಾರ್ಥಿವೇತನ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] छात्रवृत्ति पात्रता और आवेदन",
+        "question": "मैं छात्रवृत्ति के लिए आवेदन कैसे करूँ?",
+        "answer": "[डेमो डेटा] पात्रता, आवश्यक दस्तावेज़ और अंतिम तिथि देखने के लिए छात्र पोर्टल पर वर्तमान छात्रवृत्ति सूचना पढ़ें। सहायता के लिए छात्रवृत्ति कार्यालय से संपर्क करें।"
+      }
+    },
+    "source": "Demo Scholarship Guidelines (mock)",
+    "reference": "mock_scholarship_application",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_004",
+    "category": "scholarship",
+    "title": "[DEMO] Scholarship application status",
+    "question": "How can I check my scholarship application status?",
+    "answer": "[DEMO DATA] Track your scholarship status using your application reference number on the official scheme portal. Keep copies of submitted documents and contact the Scholarship Office if a correction request is unclear.",
+    "keywords": ["scholarship status", "application status", "stipend", "ವಿದ್ಯಾರ್ಥಿವೇತನ ಸ್ಥಿತಿ", "ಅರ್ಜಿ ಸ್ಥಿತಿ", "छात्रवृत्ति स्थिति", "आवेदन स्थिति"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Scholarship application status",
+        "question": "How can I check my scholarship application status?",
+        "answer": "[DEMO DATA] Track your scholarship status using your application reference number on the official scheme portal. Keep copies of submitted documents and contact the Scholarship Office if a correction request is unclear."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿ ಸ್ಥಿತಿ",
+        "question": "ನನ್ನ ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿ ಸ್ಥಿತಿಯನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸಬಹುದು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅಧಿಕೃತ ಯೋಜನಾ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಅರ್ಜಿ ಉಲ್ಲೇಖ ಸಂಖ್ಯೆಯ ಮೂಲಕ ಸ್ಥಿತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] छात्रवृत्ति आवेदन स्थिति",
+        "question": "मैं अपने छात्रवृत्ति आवेदन की स्थिति कैसे देखूँ?",
+        "answer": "[डेमो डेटा] आधिकारिक योजना पोर्टल पर अपनी आवेदन संदर्भ संख्या से स्थिति देखें। अधिक जानकारी के लिए छात्रवृत्ति कार्यालय से संपर्क करें।"
+      }
+    },
+    "source": "Demo Scholarship Guidelines (mock)",
+    "reference": "mock_scholarship_status",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_005",
+    "category": "attendance",
+    "title": "[DEMO] Checking attendance records",
+    "question": "Where can I check my attendance?",
+    "answer": "[DEMO DATA] View your course-wise attendance percentage in the student portal or official learning system. If you notice a discrepancy, report the course name and date promptly to the course instructor.",
+    "keywords": ["attendance", "class attendance", "absent", "ಹಾಜರಾತಿ", "ಗೈರು", "उपस्थिति", "हाजिरी"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Checking attendance records",
+        "question": "Where can I check my attendance?",
+        "answer": "[DEMO DATA] View your course-wise attendance percentage in the student portal or official learning system. If you notice a discrepancy, report the course name and date promptly to the course instructor."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಹಾಜರಾತಿ ದಾಖಲೆ ಪರಿಶೀಲನೆ",
+        "question": "ನನ್ನ ಹಾಜರಾತಿಯನ್ನು ಎಲ್ಲಿ ಪರಿಶೀಲಿಸಬಹುದು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ವಿದ್ಯಾರ್ಥಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ನಿಮ್ಮ ಕೋರ್ಸ್‌ವಾರು ಹಾಜರಾತಿ ಶೇಕಡಾವನ್ನು ನೋಡಿ. ವ್ಯತ್ಯಾಸ ಕಂಡರೆ ಅಧ್ಯಾಪಕರಿಗೆ ತಿಳಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] उपस्थिति रिकॉर्ड देखना",
+        "question": "मैं अपनी उपस्थिति कहाँ देख सकता हूँ?",
+        "answer": "[डेमो डेटा] छात्र पोर्टल पर अपनी विषयवार उपस्थिति देखें। किसी त्रुटि की स्थिति में तुरंत संबंधित शिक्षक को सूचित करें।"
+      }
+    },
+    "source": "Demo Attendance Policy (mock)",
+    "reference": "mock_attendance_records",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_006",
+    "category": "attendance",
+    "title": "[DEMO] Low attendance support",
+    "question": "What should I do if my attendance is below the required level?",
+    "answer": "[DEMO DATA] Minimum attendance rules and permitted condonation policies follow published college regulations. Speak with your course instructor or academic adviser early and request an official review if a record looks wrong.",
+    "keywords": ["attendance shortage", "low attendance", "condonation", "ಹಾಜರಾತಿ ಕೊರತೆ", "ಕಡಿಮೆ ಹಾಜರಾತಿ", "कम उपस्थिति", "उपस्थिति की कमी"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Low attendance support",
+        "question": "What should I do if my attendance is below the required level?",
+        "answer": "[DEMO DATA] Minimum attendance rules and permitted condonation policies follow published college regulations. Speak with your course instructor or academic adviser early and request an official review if a record looks wrong."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಕಡಿಮೆ ಹಾಜರಾತಿಗೆ ನೆರವು",
+        "question": "ಹಾಜರಾತಿ ಕಡಿಮೆಯಿದ್ದರೆ ಏನು ಮಾಡಬೇಕು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಕನಿಷ್ಠ ಹಾಜರಾತಿ ನಿಯಮಗಳಿಗಾಗಿ ಕಾಲೇಜು ಮಾರ್ಗಸೂಚಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ಮತ್ತು ತಕ್ಷಣ ಅಧ್ಯಾಪಕರು ಅಥವಾ ಸಲಹೆಗಾರರೊಂದಿಗೆ ಮಾತನಾಡಿ."
+      },
+      "hi": {
+        "title": "[डेमो] कम उपस्थिति में सहायता",
+        "question": "उपस्थिति कम हो तो क्या करना चाहिए?",
+        "answer": "[डेमो डेटा] न्यूनतम उपस्थिति नियम कॉलेज नीति के अनुसार तय होते हैं। अपने शिक्षक या शैक्षणिक सलाहकार से शीघ्र संपर्क करें।"
+      }
+    },
+    "source": "Demo Attendance Policy (mock)",
+    "reference": "mock_attendance_shortage",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_007",
+    "category": "fees",
+    "title": "[DEMO] Paying college fees and getting receipts",
+    "question": "How do I pay my college fees and download a receipt?",
+    "answer": "[DEMO DATA] Pay college and semester fees only through the payment portal listed in the official fee circular. Keep the transaction reference to download your receipt, and contact the Accounts Office if a debit is not reflected.",
+    "keywords": ["fees", "fee payment", "tuition", "receipt", "challan", "ಶುಲ್ಕ", "ರಸೀದಿ", "फीस", "शुल्क", "रसीद"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Paying college fees and getting receipts",
+        "question": "How do I pay my college fees and download a receipt?",
+        "answer": "[DEMO DATA] Pay college and semester fees only through the payment portal listed in the official fee circular. Keep the transaction reference to download your receipt, and contact the Accounts Office if a debit is not reflected."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಕಾಲೇಜು ಶುಲ್ಕ ಪಾವತಿ ಮತ್ತು ರಸೀದಿ",
+        "question": "ಶುಲ್ಕವನ್ನು ಹೇಗೆ ಪಾವತಿಸಿ ರಸೀದಿ ಪಡೆಯಬೇಕು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅಧಿಕೃತ ಪೋರ್ಟಲ್ ಮೂಲಕ ಶುಲ್ಕ ಪಾವತಿಸಿ ರಸೀದಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ. ಸಮಸ್ಯೆಯಾದರೆ ಲೆಕ್ಕಪತ್ರ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] कॉलेज फीस भुगतान और रसीद",
+        "question": "कॉलेज फीस कैसे जमा करें और रसीद कैसे पाएँ?",
+        "answer": "[डेमो डेटा] आधिकारिक पोर्टल से फीस जमा करें और लेन-देन संदर्भ सुरक्षित रखकर रसीद डाउनलोड करें। समस्या होने पर लेखा कार्यालय से संपर्क करें।"
+      }
+    },
+    "source": "Demo Fee Guidelines (mock)",
+    "reference": "mock_fees_payment_receipt",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_008",
+    "category": "fees",
+    "title": "[DEMO] Fee deadlines and pending balance",
+    "question": "How can I check my fee due date or pending balance?",
+    "answer": "[DEMO DATA] Check your pending balance and payment deadline on the student portal and latest official fee notice. Because amounts vary by program and intake, ask the Accounts Office to confirm individual balances or late-fee rules.",
+    "keywords": ["fee balance", "due date", "late fee", "fee deadline", "ಶುಲ್ಕ ಬಾಕಿ", "ವಿಳಂಬ ಶುಲ್ಕ", "फीस बकाया", "विलंब शुल्क"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Fee deadlines and pending balance",
+        "question": "How can I check my fee due date or pending balance?",
+        "answer": "[DEMO DATA] Check your pending balance and payment deadline on the student portal and latest official fee notice. Because amounts vary by program and intake, ask the Accounts Office to confirm individual balances or late-fee rules."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಶುಲ್ಕ ಬಾಕಿ ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕ",
+        "question": "ಶುಲ್ಕ ಬಾಕಿ ಅಥವಾ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸಬೇಕು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ವಿದ್ಯಾರ್ಥಿ ಪೋರ್ಟಲ್ ಮತ್ತು ಅಧಿಕೃತ ಶುಲ್ಕ ಪ್ರಕಟಣೆಯನ್ನು ನೋಡಿ ಅಥವಾ ಲೆಕ್ಕಪತ್ರ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] फीस बकाया और अंतिम तिथि",
+        "question": "फीस बकाया या अंतिम तिथि कैसे जानें?",
+        "answer": "[डेमो डेटा] छात्र पोर्टल और नवीनतम आधिकारिक फीस सूचना देखें या पुष्टि के लिए लेखा कार्यालय से संपर्क करें।"
+      }
+    },
+    "source": "Demo Fee Guidelines (mock)",
+    "reference": "mock_fees_deadline_balance",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_009",
+    "category": "hostel",
+    "title": "[DEMO] Hostel application and room allocation",
+    "question": "How do I apply for a hostel room?",
+    "answer": "[DEMO DATA] Submit the hostel application form and required documents by the deadline shown in the Hostel Office notice. Room allocation depends on published eligibility and availability.",
+    "keywords": ["hostel", "hostel room", "accommodation", "room allocation", "ವಿದ್ಯಾರ್ಥಿನಿಲಯ", "ಹಾಸ್ಟೆಲ್", "ವಸತಿ", "छात्रावास", "हॉस्टल", "आवास"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Hostel application and room allocation",
+        "question": "How do I apply for a hostel room?",
+        "answer": "[DEMO DATA] Submit the hostel application form and required documents by the deadline shown in the Hostel Office notice. Room allocation depends on published eligibility and availability."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ವಿದ್ಯಾರ್ಥಿನಿಲಯ ಅರ್ಜಿ",
+        "question": "ಹಾಸ್ಟೆಲ್ ಕೊಠಡಿಗೆ ಹೇಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ವಿದ್ಯಾರ್ಥಿನಿಲಯ ಕಚೇರಿಯ ಪ್ರಕಟಣೆಯಲ್ಲಿರುವ ನಿಯಮಗಳಂತೆ ಅರ್ಜಿ ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ಸಲ್ಲಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] छात्रावास आवेदन और आवंटन",
+        "question": "छात्रावास के कमरे के लिए आवेदन कैसे करें?",
+        "answer": "[डेमो डेटा] छात्रावास कार्यालय की सूचना के अनुसार अंतिम तिथि से पहले आवेदन और दस्तावेज़ जमा करें।"
+      }
+    },
+    "source": "Demo Hostel Handbook (mock)",
+    "reference": "mock_hostel_application",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_010",
+    "category": "hostel",
+    "title": "[DEMO] Hostel maintenance and repair complaints",
+    "question": "How do I report a hostel maintenance or water leak issue?",
+    "answer": "[DEMO DATA] Log routine hostel room repairs (plumbing, water leak, electrical, furniture) with your room number in the hostel maintenance register or support desk. For urgent safety concerns, contact the hostel warden or campus security immediately.",
+    "keywords": ["hostel maintenance", "hostel complaint", "repair", "water leak", "warden", "ಹಾಸ್ಟೆಲ್ ದುರಸ್ತಿ", "ವಾರ್ಡನ್", "छात्रावास मरम्मत", "वार्डन"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Hostel maintenance and repair complaints",
+        "question": "How do I report a hostel maintenance or water leak issue?",
+        "answer": "[DEMO DATA] Log routine hostel room repairs (plumbing, water leak, electrical, furniture) with your room number in the hostel maintenance register or support desk. For urgent safety concerns, contact the hostel warden or campus security immediately."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಹಾಸ್ಟೆಲ್ ದುರಸ್ತಿ ದೂರು",
+        "question": "ಹಾಸ್ಟೆಲ್ ಕೊಠಡಿ ದುರಸ್ತಿ ಸಮಸ್ಯೆಯನ್ನು ಹೇಗೆ ವರದಿ ಮಾಡಬೇಕು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಕೊಠಡಿ ಸಂಖ್ಯೆಯೊಂದಿಗೆ ವಿದ್ಯಾರ್ಥಿನಿಲಯ ದುರಸ್ತಿ ಪುಸ್ತಕದಲ್ಲಿ ವರದಿ ಮಾಡಿ. ತುರ್ತು ಸಂದರ್ಭದಲ್ಲಿ ವಾರ್ಡನ್ ಅವರನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] छात्रावास मरम्मत शिकायत",
+        "question": "हॉस्टल के कमरे में मरम्मत समस्या कैसे दर्ज करें?",
+        "answer": "[डेमो डेटा] अपने कमरे के नंबर के साथ छात्रावास रखरखाव रजिस्टर में शिकायत दर्ज करें। तत्काल समस्या के लिए वार्डन से संपर्क करें।"
+      }
+    },
+    "source": "Demo Hostel Handbook (mock)",
+    "reference": "mock_hostel_maintenance",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_011",
+    "category": "admission",
+    "title": "[DEMO] Admission eligibility and prospectus",
+    "question": "How do I check admission eligibility and apply?",
+    "answer": "[DEMO DATA] Read the official admission prospectus for program eligibility, selection criteria, and intake dates. Submit applications only through the official Admissions Office portal.",
+    "keywords": ["admission", "admissions", "eligibility", "prospectus", "enrollment", "ಪ್ರವೇಶ", "ಅಡ್ಮಿಷನ್", "ಮಾಹಿತಿಪುಸ್ತಕ", "प्रवेश", "एडमिशन", "विवरणिका"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Admission eligibility and prospectus",
+        "question": "How do I check admission eligibility and apply?",
+        "answer": "[DEMO DATA] Read the official admission prospectus for program eligibility, selection criteria, and intake dates. Submit applications only through the official Admissions Office portal."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಪ್ರವೇಶ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ",
+        "question": "ಪ್ರವೇಶ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ ವಿವರ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಕಾರ್ಯಕ್ರಮದ ಅರ್ಹತೆ ಮತ್ತು ದಿನಾಂಕಗಳಿಗಾಗಿ ಅಧಿಕೃತ ಪ್ರವೇಶ ಮಾಹಿತಿಪುಸ್ತಕವನ್ನು ನೋಡಿ ಮತ್ತು ಪ್ರವೇಶ ಕಚೇರಿ ಪೋರ್ಟಲ್ ಮೂಲಕ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] प्रवेश पात्रता और आवेदन",
+        "question": "प्रवेश पात्रता और आवेदन प्रक्रिया कैसे जानें?",
+        "answer": "[डेमो डेटा] पात्रता और प्रवेश तिथियों के लिए आधिकारिक विवरणिका पढ़ें और प्रवेश कार्यालय पोर्टल से आवेदन करें।"
+      }
+    },
+    "source": "Demo Admissions Guide (mock)",
+    "reference": "mock_admission_eligibility",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_012",
+    "category": "admission",
+    "title": "[DEMO] Admission document verification",
+    "question": "Which certificates are required for admission document verification?",
+    "answer": "[DEMO DATA] Bring the documents listed in your program admission notice, typically including photo ID, prior academic mark sheets, transfer certificates, and applicable category certificates. Contact the Admissions Office if any document is pending.",
+    "keywords": ["document verification", "admission documents", "certificate", "ದಾಖಲೆ ಪರಿಶೀಲನೆ", "ಪ್ರವೇಶ ದಾಖಲೆ", "दस्तावेज़ सत्यापन", "प्रवेश दस्तावेज़"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Admission document verification",
+        "question": "Which certificates are required for admission document verification?",
+        "answer": "[DEMO DATA] Bring the documents listed in your program admission notice, typically including photo ID, prior academic mark sheets, transfer certificates, and applicable category certificates. Contact the Admissions Office if any document is pending."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಪ್ರವೇಶ ದಾಖಲೆ ಪರಿಶೀಲನೆ",
+        "question": "ಪ್ರವೇಶ ದಾಖಲೆ ಪರಿಶೀಲನೆಗೆ ಯಾವ ಪ್ರಮಾಣಪತ್ರಗಳು ಬೇಕು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಪ್ರವೇಶ ಪ್ರಕಟಣೆಯಲ್ಲಿರುವ ಗುರುತಿನ ಪತ್ರ, ಅಂಕಪಟ್ಟಿ ಮತ್ತು ಇತರ ಪ್ರಮಾಣಪತ್ರಗಳನ್ನು ತನ್ನಿ. ಸಂದೇಹವಿದ್ದರೆ ಪ್ರವೇಶ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] प्रवेश दस्तावेज़ सत्यापन",
+        "question": "प्रवेश दस्तावेज़ सत्यापन के लिए कौन-से प्रमाणपत्र चाहिए?",
+        "answer": "[डेमो डेटा] प्रवेश सूचना में बताए गए पहचान पत्र, अंकपत्र और अन्य प्रमाणपत्र साथ लाएँ। शंका होने पर प्रवेश कार्यालय से संपर्क करें।"
+      }
+    },
+    "source": "Demo Admissions Guide (mock)",
+    "reference": "mock_admission_documents",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_013",
+    "category": "college_contacts",
+    "title": "[DEMO] Finding the right college office",
+    "question": "Which college office should I contact for my issue?",
+    "answer": "[DEMO DATA] Contact the Examination Cell for exams, Scholarship Office for aid, Attendance Office for attendance, Accounts Office for fees, Hostel Office for accommodation, Admissions Office for admissions, or the College Service Desk for general routing.",
+    "keywords": ["college contact", "which office", "directory", "service desk", "ಸಂಪರ್ಕ", "ಯಾವ ಕಚೇರಿ", "संपर्क", "किस कार्यालय"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Finding the right college office",
+        "question": "Which college office should I contact for my issue?",
+        "answer": "[DEMO DATA] Contact the Examination Cell for exams, Scholarship Office for aid, Attendance Office for attendance, Accounts Office for fees, Hostel Office for accommodation, Admissions Office for admissions, or the College Service Desk for general routing."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಸರಿಯಾದ ಕಾಲೇಜು ಕಚೇರಿ ಸಂಪರ್ಕ",
+        "question": "ನನ್ನ ಸಮಸ್ಯೆಗೆ ಯಾವ ಕಾಲೇಜು ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಬೇಕು?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಪರೀಕ್ಷೆಗೆ ಪರೀಕ್ಷಾ ವಿಭಾಗ, ಶುಲ್ಕಕ್ಕೆ ಲೆಕ್ಕಪತ್ರ ಕಚೇರಿ, ವಿದ್ಯಾರ್ಥಿವೇತನಕ್ಕೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಕಚೇರಿ, ವಸತಿಗೆ ಹಾಸ್ಟೆಲ್ ಕಚೇರಿ ಅಥವಾ ಕಾಲೇಜು ಸೇವಾ ಕೇಂದ್ರವನ್ನು ಸಂಪರ್ಕಿಸಿ."
+      },
+      "hi": {
+        "title": "[डेमो] सही कॉलेज कार्यालय संपर्क",
+        "question": "अपनी समस्या के लिए किस कॉलेज कार्यालय से संपर्क करूँ?",
+        "answer": "[डेमो डेटा] परीक्षा के लिए परीक्षा विभाग, फीस के लिए लेखा कार्यालय, छात्रवृत्ति के लिए छात्रवृत्ति कार्यालय, आवास के लिए छात्रावास कार्यालय या कॉलेज सेवा केंद्र से संपर्क करें।"
+      }
+    },
+    "source": "Demo College Contact Directory (mock)",
+    "reference": "mock_college_contact_routing",
+    "verified": true
+  },
+  {
+    "id": "mock_faq_014",
+    "category": "college_contacts",
+    "title": "[DEMO] Official contact details and office hours",
+    "question": "Where can I find verified department email, phone number, and office hours?",
+    "answer": "[DEMO DATA] Official department email addresses, phone numbers, and office hours are published on the college website and campus directory. This demo knowledge base does not fabricate contact details; check the student service desk if the directory is unavailable.",
+    "keywords": ["contact details", "email", "phone number", "office hours", "help desk", "ಸಂಪರ್ಕ ವಿವರ", "ಕಚೇರಿ ಸಮಯ", "ಸಹಾಯ ಕೇಂದ್ರ", "संपर्क विवरण", "कार्यालय समय", "ईमेल", "फोन नंबर"],
+    "language": "en",
+    "translations": {
+      "en": {
+        "title": "[DEMO] Official contact details and office hours",
+        "question": "Where can I find verified department email, phone number, and office hours?",
+        "answer": "[DEMO DATA] Official department email addresses, phone numbers, and office hours are published on the college website and campus directory. This demo knowledge base does not fabricate contact details; check the student service desk if the directory is unavailable."
+      },
+      "kn": {
+        "title": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ] ಅಧಿಕೃತ ಸಂಪರ್ಕ ವಿವರ ಮತ್ತು ಕಚೇರಿ ಸಮಯ",
+        "question": "ವಿಭಾಗದ ಇಮೇಲ್, ದೂರವಾಣಿ ಸಂಖ್ಯೆ ಮತ್ತು ಕಚೇರಿ ಸಮಯ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?",
+        "answer": "[ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಮಾಹಿತಿ] ಅಧಿಕೃತ ಕಾಲೇಜು ವೆಬ್‌ಸೈಟ್ ಮತ್ತು ಸಂಪರ್ಕ ಪಟ್ಟಿಯಲ್ಲಿ ವಿಭಾಗದ ಇಮೇಲ್, ದೂರವಾಣಿ ಮತ್ತು ಕಚೇರಿ ಸಮಯ ಲಭ್ಯವಿರುತ್ತದೆ."
+      },
+      "hi": {
+        "title": "[डेमो] आधिकारिक संपर्क विवरण और कार्यालय समय",
+        "question": "विभाग का ईमेल, फोन नंबर और कार्यालय समय कहाँ मिलेंगे?",
+        "answer": "[डेमो डेटा] आधिकारिक कॉलेज वेबसाइट और निर्देशिका में विभाग का ईमेल, फोन नंबर और कार्यालय समय प्रकाशित होता है।"
+      }
+    },
+    "source": "Demo College Contact Directory (mock)",
+    "reference": "mock_college_contact_details",
+    "verified": true
+  }
+]

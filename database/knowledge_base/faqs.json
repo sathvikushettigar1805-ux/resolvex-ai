@@ -1,0 +1,274 @@
+[
+  {
+    "id": "faq_001",
+    "category": "examination",
+    "title": "Finding your examination hall ticket",
+    "question": "Where can I download my examination hall ticket?",
+    "answer": "For this demonstration, hall tickets are made available in the student portal after exam registration is confirmed. Check that your name and course details are correct. If the ticket is missing or has an error, contact the Examination Cell through the official college directory before the examination.",
+    "keywords": ["hall ticket", "admit card", "exam ticket", "ಪರೀಕ್ಷಾ ಪ್ರವೇಶ ಪತ್ರ", "ಹಾಲ್ ಟಿಕೆಟ್", "प्रवेश पत्र", "हॉल टिकट"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Finding your examination hall ticket", "question": "Where can I download my examination hall ticket?", "answer": "For this demonstration, hall tickets are made available in the student portal after exam registration is confirmed. Check that your name and course details are correct. If the ticket is missing or has an error, contact the Examination Cell through the official college directory before the examination."},
+      "kn": {"title": "ಪರೀಕ್ಷೆಯ ಹಾಲ್ ಟಿಕೆಟ್ ಪಡೆಯುವುದು", "question": "ನನ್ನ ಪರೀಕ್ಷೆಯ ಹಾಲ್ ಟಿಕೆಟ್ ಅನ್ನು ಎಲ್ಲಿ ಡೌನ್‌ಲೋಡ್ ಮಾಡಬಹುದು?", "answer": "ಈ ಪ್ರಾತ್ಯಕ್ಷಿಕೆಯಲ್ಲಿ, ಪರೀಕ್ಷಾ ನೋಂದಣಿ ದೃಢಪಟ್ಟ ನಂತರ ವಿದ್ಯಾರ್ಥಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಹಾಲ್ ಟಿಕೆಟ್ ಲಭ್ಯವಾಗುತ್ತದೆ. ನಿಮ್ಮ ಹೆಸರು ಮತ್ತು ಕೋರ್ಸ್ ವಿವರಗಳನ್ನು ಪರಿಶೀಲಿಸಿ. ಟಿಕೆಟ್ ಕಾಣದಿದ್ದರೆ ಅಥವಾ ತಪ್ಪಿದ್ದರೆ, ಪರೀಕ್ಷೆಗೆ ಮೊದಲು ಅಧಿಕೃತ ಕಾಲೇಜು ಸಂಪರ್ಕ ಪಟ್ಟಿಯ ಮೂಲಕ ಪರೀಕ್ಷಾ ವಿಭಾಗವನ್ನು ಸಂಪರ್ಕಿಸಿ."},
+      "hi": {"title": "परीक्षा का हॉल टिकट प्राप्त करना", "question": "मैं अपना परीक्षा हॉल टिकट कहाँ से डाउनलोड कर सकता/सकती हूँ?", "answer": "इस प्रदर्शन उदाहरण में, परीक्षा पंजीकरण की पुष्टि के बाद छात्र पोर्टल पर हॉल टिकट उपलब्ध होता है। अपना नाम और पाठ्यक्रम विवरण जाँचें। टिकट न मिले या उसमें त्रुटि हो तो परीक्षा से पहले आधिकारिक कॉलेज संपर्क सूची के माध्यम से परीक्षा विभाग से संपर्क करें।"}
+    },
+    "source": "Demonstration College Examination Guidelines (sample)",
+    "reference": "examination_hall_ticket",
+    "verified": true
+  },
+  {
+    "id": "faq_002",
+    "category": "examination",
+    "title": "Internal examination rules",
+    "question": "How are internal examinations and assessments handled?",
+    "answer": "Internal assessment requirements can differ by course. In this demonstration, students should check the course syllabus and the instructor's published assessment plan for tests, assignments, attendance criteria, and dates. Ask the course instructor or department office to clarify a rule that is not listed.",
+    "keywords": ["internal exam", "internal assessment", "CIA", "tests", "assignments", "ಆಂತರಿಕ ಪರೀಕ್ಷೆ", "ಆಂತರಿಕ ಮೌಲ್ಯಮಾಪನ", "आंतरिक परीक्षा", "आंतरिक मूल्यांकन"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Internal examination rules", "question": "How are internal examinations and assessments handled?", "answer": "Internal assessment requirements can differ by course. In this demonstration, students should check the course syllabus and the instructor's published assessment plan for tests, assignments, attendance criteria, and dates. Ask the course instructor or department office to clarify a rule that is not listed."},
+      "kn": {"title": "ಆಂತರಿಕ ಪರೀಕ್ಷೆಯ ನಿಯಮಗಳು", "question": "ಆಂತರಿಕ ಪರೀಕ್ಷೆಗಳು ಮತ್ತು ಮೌಲ್ಯಮಾಪನ ಹೇಗೆ ನಡೆಯುತ್ತವೆ?", "answer": "ಆಂತರಿಕ ಮೌಲ್ಯಮಾಪನದ ಅವಶ್ಯಕತೆಗಳು ಕೋರ್ಸ್ ಪ್ರಕಾರ ಬದಲಾಗಬಹುದು. ಈ ಪ್ರಾತ್ಯಕ್ಷಿಕೆಯಲ್ಲಿ, ಪರೀಕ್ಷೆಗಳು, ಕಾರ್ಯಯೋಜನೆಗಳು, ಹಾಜರಾತಿ ಮಾನದಂಡಗಳು ಮತ್ತು ದಿನಾಂಕಗಳಿಗಾಗಿ ಕೋರ್ಸ್ ಪಠ್ಯಕ್ರಮ ಹಾಗೂ ಅಧ್ಯಾಪಕರ ಮೌಲ್ಯಮಾಪನ ಯೋಜನೆಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಪಟ್ಟಿ ಮಾಡದ ನಿಯಮದ ಬಗ್ಗೆ ಅಧ್ಯಾಪಕರು ಅಥವಾ ವಿಭಾಗ ಕಚೇರಿಯನ್ನು ಕೇಳಿ."},
+      "hi": {"title": "आंतरिक परीक्षा के नियम", "question": "आंतरिक परीक्षाएँ और मूल्यांकन कैसे होते हैं?", "answer": "आंतरिक मूल्यांकन की आवश्यकताएँ पाठ्यक्रम के अनुसार अलग हो सकती हैं। इस प्रदर्शन उदाहरण में, परीक्षाओं, असाइनमेंट, उपस्थिति मानदंड और तारीखों के लिए पाठ्यक्रम तथा शिक्षक की प्रकाशित मूल्यांकन योजना देखें। सूची में न दिए गए नियम के लिए शिक्षक या विभाग कार्यालय से पूछें।"}
+    },
+    "source": "Demonstration College Examination Guidelines (sample)",
+    "reference": "examination_internal_rules",
+    "verified": true
+  },
+  {
+    "id": "faq_003",
+    "category": "examination",
+    "title": "Examination timetable and results",
+    "question": "Where can I check the examination timetable or results?",
+    "answer": "Check the student portal and official college notices for the latest timetable and result announcements in this demonstration. Confirm the course and semester before relying on a notice. If a result is missing or appears incorrect, contact the Examination Cell using the official college directory.",
+    "keywords": ["exam timetable", "exam schedule", "results", "ಮಹಾವಿದ್ಯಾಲಯ ಪರೀಕ್ಷಾ ವೇಳಾಪಟ್ಟಿ", "ಫಲಿತಾಂಶ", "परीक्षा समय-सारणी", "परिणाम"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Examination timetable and results", "question": "Where can I check the examination timetable or results?", "answer": "Check the student portal and official college notices for the latest timetable and result announcements in this demonstration. Confirm the course and semester before relying on a notice. If a result is missing or appears incorrect, contact the Examination Cell using the official college directory."},
+      "kn": {"title": "ಪರೀಕ್ಷಾ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಫಲಿತಾಂಶ", "question": "ಪರೀಕ್ಷಾ ವೇಳಾಪಟ್ಟಿ ಅಥವಾ ಫಲಿತಾಂಶವನ್ನು ಎಲ್ಲಿ ಪರಿಶೀಲಿಸಬಹುದು?", "answer": "ಈ ಪ್ರಾತ್ಯಕ್ಷಿಕೆಯಲ್ಲಿ ಇತ್ತೀಚಿನ ವೇಳಾಪಟ್ಟಿ ಮತ್ತು ಫಲಿತಾಂಶ ಪ್ರಕಟಣೆಗಳಿಗಾಗಿ ವಿದ್ಯಾರ್ಥಿ ಪೋರ್ಟಲ್ ಹಾಗೂ ಅಧಿಕೃತ ಕಾಲೇಜು ಸೂಚನೆಗಳನ್ನು ನೋಡಿ. ಸೂಚನೆಯನ್ನು ಅನುಸರಿಸುವ ಮೊದಲು ಕೋರ್ಸ್ ಮತ್ತು ಸೆಮಿಸ್ಟರ್ ಪರಿಶೀಲಿಸಿ. ಫಲಿತಾಂಶ ಕಾಣದಿದ್ದರೆ ಅಥವಾ ತಪ್ಪಿದ್ದರೆ ಅಧಿಕೃತ ಸಂಪರ್ಕ ಪಟ್ಟಿಯ ಮೂಲಕ ಪರೀಕ್ಷಾ ವಿಭಾಗವನ್ನು ಸಂಪರ್ಕಿಸಿ."},
+      "hi": {"title": "परीक्षा समय-सारणी और परिणाम", "question": "परीक्षा समय-सारणी या परिणाम कहाँ देख सकता/सकती हूँ?", "answer": "इस प्रदर्शन उदाहरण में नवीनतम समय-सारणी और परिणाम घोषणाओं के लिए छात्र पोर्टल और आधिकारिक कॉलेज सूचनाएँ देखें। सूचना पर भरोसा करने से पहले पाठ्यक्रम और सेमेस्टर जाँचें। परिणाम न मिले या गलत लगे तो आधिकारिक संपर्क सूची के माध्यम से परीक्षा विभाग से संपर्क करें।"}
+    },
+    "source": "Demonstration College Examination Guidelines (sample)",
+    "reference": "examination_timetable_results",
+    "verified": true
+  },
+  {
+    "id": "faq_004",
+    "category": "scholarship",
+    "title": "Scholarship eligibility and applications",
+    "question": "How do I find scholarships and apply?",
+    "answer": "Scholarship eligibility, required documents, and deadlines depend on the specific scheme. Review the current scheme notice and its official application portal before applying. For this demonstration, the Scholarship Office can help explain the listed process but cannot guarantee eligibility or approval.",
+    "keywords": ["scholarship", "financial aid", "apply", "eligibility", "ವಿದ್ಯಾರ್ಥಿವೇತನ", "ಆರ್ಥಿಕ ನೆರವು", "छात्रवृत्ति", "वित्तीय सहायता"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Scholarship eligibility and applications", "question": "How do I find scholarships and apply?", "answer": "Scholarship eligibility, required documents, and deadlines depend on the specific scheme. Review the current scheme notice and its official application portal before applying. For this demonstration, the Scholarship Office can help explain the listed process but cannot guarantee eligibility or approval."},
+      "kn": {"title": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ", "question": "ವಿದ್ಯಾರ್ಥಿವೇತನಗಳನ್ನು ಹೇಗೆ ಹುಡುಕಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು?", "answer": "ಅರ್ಹತೆ, ಅಗತ್ಯ ದಾಖಲೆಗಳು ಮತ್ತು ಕೊನೆಯ ದಿನಾಂಕಗಳು ಯೋಜನೆಗೆ ಅನುಗುಣವಾಗಿ ಬದಲಾಗುತ್ತವೆ. ಅರ್ಜಿ ಸಲ್ಲಿಸುವ ಮೊದಲು ಪ್ರಸ್ತುತ ಯೋಜನೆಯ ಪ್ರಕಟಣೆ ಮತ್ತು ಅಧಿಕೃತ ಅರ್ಜಿ ಪೋರ್ಟಲ್ ಪರಿಶೀಲಿಸಿ. ಈ ಪ್ರಾತ್ಯಕ್ಷಿಕೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿವೇತನ ಕಚೇರಿ ಪ್ರಕ್ರಿಯೆಯನ್ನು ವಿವರಿಸಬಹುದು; ಅರ್ಹತೆ ಅಥವಾ ಅನುಮೋದನೆಯನ್ನು ಖಾತರಿಪಡಿಸುವುದಿಲ್ಲ."},
+      "hi": {"title": "छात्रवृत्ति पात्रता और आवेदन", "question": "छात्रवृत्तियाँ कैसे खोजें और आवेदन कैसे करें?", "answer": "पात्रता, आवश्यक दस्तावेज़ और अंतिम तिथियाँ योजना के अनुसार अलग-अलग होती हैं। आवेदन से पहले वर्तमान योजना सूचना और आधिकारिक आवेदन पोर्टल देखें। इस प्रदर्शन उदाहरण में छात्रवृत्ति कार्यालय प्रक्रिया समझा सकता है, लेकिन पात्रता या स्वीकृति की गारंटी नहीं दे सकता।"}
+    },
+    "source": "Demonstration College Scholarship Guidelines (sample)",
+    "reference": "scholarship_application",
+    "verified": true
+  },
+  {
+    "id": "faq_005",
+    "category": "scholarship",
+    "title": "Scholarship application status",
+    "question": "How can I check the status of my scholarship application?",
+    "answer": "Use the official scheme portal or application reference number to check the latest status. Keep a copy of submitted documents and note any correction request or deadline shown there. If the portal does not explain the status, contact the Scholarship Office through the official college directory.",
+    "keywords": ["scholarship status", "application status", "payment status", "ವಿದ್ಯಾರ್ಥಿವೇತನ ಸ್ಥಿತಿ", "ಅರ್ಜಿ ಸ್ಥಿತಿ", "छात्रवृत्ति स्थिति", "आवेदन की स्थिति"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Scholarship application status", "question": "How can I check the status of my scholarship application?", "answer": "Use the official scheme portal or application reference number to check the latest status. Keep a copy of submitted documents and note any correction request or deadline shown there. If the portal does not explain the status, contact the Scholarship Office through the official college directory."},
+      "kn": {"title": "ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿಯ ಸ್ಥಿತಿ", "question": "ನನ್ನ ವಿದ್ಯಾರ್ಥಿವೇತನ ಅರ್ಜಿಯ ಸ್ಥಿತಿಯನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸಬಹುದು?", "answer": "ಇತ್ತೀಚಿನ ಸ್ಥಿತಿಗಾಗಿ ಅಧಿಕೃತ ಯೋಜನಾ ಪೋರ್ಟಲ್ ಅಥವಾ ಅರ್ಜಿ ಉಲ್ಲೇಖ ಸಂಖ್ಯೆಯನ್ನು ಬಳಸಿ. ಸಲ್ಲಿಸಿದ ದಾಖಲೆಗಳ ಪ್ರತಿಯನ್ನು ಇಟ್ಟುಕೊಳ್ಳಿ ಮತ್ತು ತಿದ್ದುಪಡಿ ವಿನಂತಿ ಅಥವಾ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ಗಮನಿಸಿ. ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ವಿವರ ಸಿಗದಿದ್ದರೆ ಅಧಿಕೃತ ಕಾಲೇಜು ಸಂಪರ್ಕ ಪಟ್ಟಿಯ ಮೂಲಕ ವಿದ್ಯಾರ್ಥಿವೇತನ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."},
+      "hi": {"title": "छात्रवृत्ति आवेदन की स्थिति", "question": "मैं अपने छात्रवृत्ति आवेदन की स्थिति कैसे देखूँ?", "answer": "नवीनतम स्थिति देखने के लिए आधिकारिक योजना पोर्टल या आवेदन संदर्भ संख्या का उपयोग करें। जमा किए गए दस्तावेज़ों की प्रति रखें और वहाँ दिखाई गई सुधार माँग या अंतिम तिथि नोट करें। पोर्टल पर जानकारी न मिले तो आधिकारिक कॉलेज संपर्क सूची से छात्रवृत्ति कार्यालय से संपर्क करें।"}
+    },
+    "source": "Demonstration College Scholarship Guidelines (sample)",
+    "reference": "scholarship_status",
+    "verified": true
+  },
+  {
+    "id": "faq_006",
+    "category": "attendance",
+    "title": "Checking attendance records",
+    "question": "Where can I check my attendance?",
+    "answer": "In this demonstration, attendance is shown in the student portal or the course's official learning system. Compare the record with your class schedule and report a possible discrepancy to the course instructor promptly, including the course and dates involved.",
+    "keywords": ["attendance", "class attendance", "absent", "ಹಾಜರಾತಿ", "ತರಗತಿ ಹಾಜರಾತಿ", "उपस्थिति", "कक्षा उपस्थिति"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Checking attendance records", "question": "Where can I check my attendance?", "answer": "In this demonstration, attendance is shown in the student portal or the course's official learning system. Compare the record with your class schedule and report a possible discrepancy to the course instructor promptly, including the course and dates involved."},
+      "kn": {"title": "ಹಾಜರಾತಿ ದಾಖಲೆ ಪರಿಶೀಲನೆ", "question": "ನನ್ನ ಹಾಜರಾತಿಯನ್ನು ಎಲ್ಲಿ ಪರಿಶೀಲಿಸಬಹುದು?", "answer": "ಈ ಪ್ರಾತ್ಯಕ್ಷಿಕೆಯಲ್ಲಿ ವಿದ್ಯಾರ್ಥಿ ಪೋರ್ಟಲ್ ಅಥವಾ ಕೋರ್ಸ್‌ನ ಅಧಿಕೃತ ಕಲಿಕಾ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಹಾಜರಾತಿ ಕಾಣುತ್ತದೆ. ದಾಖಲೆಯನ್ನು ನಿಮ್ಮ ತರಗತಿ ವೇಳಾಪಟ್ಟಿಯೊಂದಿಗೆ ಹೋಲಿಸಿ; ವ್ಯತ್ಯಾಸ ಕಂಡರೆ ಕೋರ್ಸ್ ಮತ್ತು ದಿನಾಂಕಗಳನ್ನು ತಿಳಿಸಿ ಅಧ್ಯಾಪಕರಿಗೆ ಕೂಡಲೇ ವರದಿ ಮಾಡಿ."},
+      "hi": {"title": "उपस्थिति रिकॉर्ड देखना", "question": "मैं अपनी उपस्थिति कहाँ देख सकता/सकती हूँ?", "answer": "इस प्रदर्शन उदाहरण में उपस्थिति छात्र पोर्टल या पाठ्यक्रम की आधिकारिक शिक्षण प्रणाली में दिखाई जाती है। रिकॉर्ड को अपनी कक्षा समय-सारणी से मिलाएँ और अंतर लगे तो पाठ्यक्रम तथा तारीखों सहित शिक्षक को शीघ्र बताएँ।"}
+    },
+    "source": "Demonstration College Attendance Guidelines (sample)",
+    "reference": "attendance_records",
+    "verified": true
+  },
+  {
+    "id": "faq_007",
+    "category": "attendance",
+    "title": "Attendance shortage support",
+    "question": "What should I do if my attendance is below the required level?",
+    "answer": "Attendance requirements and any permitted exceptions are set by the applicable course and college rules. Check the current attendance policy and speak with your course instructor or academic adviser as soon as possible. Do not rely on an assumed relaxation; request an official review if you believe the record is wrong.",
+    "keywords": ["attendance shortage", "low attendance", "attendance requirement", "ಹಾಜರಾತಿ ಕೊರತೆ", "ಕಡಿಮೆ ಹಾಜರಾತಿ", "कम उपस्थिति", "उपस्थिति की कमी"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Attendance shortage support", "question": "What should I do if my attendance is below the required level?", "answer": "Attendance requirements and any permitted exceptions are set by the applicable course and college rules. Check the current attendance policy and speak with your course instructor or academic adviser as soon as possible. Do not rely on an assumed relaxation; request an official review if you believe the record is wrong."},
+      "kn": {"title": "ಹಾಜರಾತಿ ಕೊರತೆಗೆ ನೆರವು", "question": "ನನ್ನ ಹಾಜರಾತಿ ಅಗತ್ಯ ಮಟ್ಟಕ್ಕಿಂತ ಕಡಿಮೆಯಿದ್ದರೆ ಏನು ಮಾಡಬೇಕು?", "answer": "ಹಾಜರಾತಿ ಅವಶ್ಯಕತೆಗಳು ಮತ್ತು ಅನುಮತಿಸಲಾದ ವಿನಾಯಿತಿಗಳು ಅನ್ವಯಿಸುವ ಕೋರ್ಸ್ ಹಾಗೂ ಕಾಲೇಜು ನಿಯಮಗಳ ಪ್ರಕಾರ ಇರುತ್ತವೆ. ಪ್ರಸ್ತುತ ನೀತಿಯನ್ನು ಪರಿಶೀಲಿಸಿ, ಸಾಧ್ಯವಾದಷ್ಟು ಬೇಗ ಅಧ್ಯಾಪಕರು ಅಥವಾ ಶೈಕ್ಷಣಿಕ ಸಲಹೆಗಾರರೊಂದಿಗೆ ಮಾತನಾಡಿ. ಊಹಿಸಿದ ವಿನಾಯಿತಿಯನ್ನು ನಂಬದೆ, ದಾಖಲೆ ತಪ್ಪಾಗಿದೆ ಎಂದು ಕಂಡರೆ ಅಧಿಕೃತ ಪರಿಶೀಲನೆ ಕೇಳಿ."},
+      "hi": {"title": "कम उपस्थिति में सहायता", "question": "उपस्थिति आवश्यक स्तर से कम हो तो मुझे क्या करना चाहिए?", "answer": "उपस्थिति की आवश्यकताएँ और अनुमत अपवाद संबंधित पाठ्यक्रम तथा कॉलेज नियमों से तय होते हैं। वर्तमान नीति देखें और जल्द से जल्द शिक्षक या शैक्षणिक सलाहकार से बात करें। किसी अनुमानित छूट पर निर्भर न रहें; रिकॉर्ड गलत लगे तो आधिकारिक समीक्षा माँगें।"}
+    },
+    "source": "Demonstration College Attendance Guidelines (sample)",
+    "reference": "attendance_shortage",
+    "verified": true
+  },
+  {
+    "id": "faq_008",
+    "category": "fees",
+    "title": "Paying college fees",
+    "question": "How do I pay my college fees and get a receipt?",
+    "answer": "Use only the payment method listed in the current official fee notice or student portal. Save the transaction reference and download or request the official receipt. If payment is debited but not reflected, contact the Accounts Office with the transaction reference; do not share passwords or one-time codes.",
+    "keywords": ["fees", "fee payment", "tuition", "receipt", "ಶುಲ್ಕ", "ಶುಲ್ಕ ಪಾವತಿ", "ರಸೀದಿ", "फीस", "शुल्क भुगतान", "रसीद"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Paying college fees", "question": "How do I pay my college fees and get a receipt?", "answer": "Use only the payment method listed in the current official fee notice or student portal. Save the transaction reference and download or request the official receipt. If payment is debited but not reflected, contact the Accounts Office with the transaction reference; do not share passwords or one-time codes."},
+      "kn": {"title": "ಕಾಲೇಜು ಶುಲ್ಕ ಪಾವತಿ", "question": "ಕಾಲೇಜು ಶುಲ್ಕವನ್ನು ಹೇಗೆ ಪಾವತಿಸಿ ರಸೀದಿ ಪಡೆಯಬೇಕು?", "answer": "ಪ್ರಸ್ತುತ ಅಧಿಕೃತ ಶುಲ್ಕ ಪ್ರಕಟಣೆ ಅಥವಾ ವಿದ್ಯಾರ್ಥಿ ಪೋರ್ಟಲ್‌ನಲ್ಲಿ ಸೂಚಿಸಿರುವ ಪಾವತಿ ವಿಧಾನವನ್ನಷ್ಟೇ ಬಳಸಿ. ವ್ಯವಹಾರ ಉಲ್ಲೇಖವನ್ನು ಉಳಿಸಿ ಮತ್ತು ಅಧಿಕೃತ ರಸೀದಿಯನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ ಅಥವಾ ಕೇಳಿ. ಹಣ ಕಡಿತವಾಗಿ ಪಾವತಿ ಕಾಣದಿದ್ದರೆ ಉಲ್ಲೇಖದೊಂದಿಗೆ ಲೆಕ್ಕಪತ್ರ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ; ಪಾಸ್‌ವರ್ಡ್ ಅಥವಾ OTP ಹಂಚಿಕೊಳ್ಳಬೇಡಿ."},
+      "hi": {"title": "कॉलेज फीस का भुगतान", "question": "कॉलेज फीस कैसे जमा करें और रसीद कैसे पाएँ?", "answer": "वर्तमान आधिकारिक फीस सूचना या छात्र पोर्टल में दिए गए भुगतान तरीके का ही उपयोग करें। लेन-देन संदर्भ सुरक्षित रखें और आधिकारिक रसीद डाउनलोड करें या माँगें। पैसा कटने के बाद भुगतान दर्ज न हो तो संदर्भ सहित लेखा कार्यालय से संपर्क करें; पासवर्ड या OTP साझा न करें।"}
+    },
+    "source": "Demonstration College Fee Payment Guidelines (sample)",
+    "reference": "fees_payment_receipt",
+    "verified": true
+  },
+  {
+    "id": "faq_009",
+    "category": "fees",
+    "title": "Fee deadlines and balances",
+    "question": "How can I confirm my fee balance or payment deadline?",
+    "answer": "Check the student portal and the latest official fee circular for your program and term. Amounts, due dates, and late-payment rules may change, so this demonstration FAQ does not quote a fee amount. Ask the Accounts Office to confirm an individual balance or possible late-fee waiver.",
+    "keywords": ["fee balance", "fee deadline", "due date", "late fee", "ಶುಲ್ಕ ಬಾಕಿ", "ಕೊನೆಯ ದಿನಾಂಕ", "ವಿಳಂಬ ಶುಲ್ಕ", "फीस बकाया", "अंतिम तिथि", "विलंब शुल्क"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Fee deadlines and balances", "question": "How can I confirm my fee balance or payment deadline?", "answer": "Check the student portal and the latest official fee circular for your program and term. Amounts, due dates, and late-payment rules may change, so this demonstration FAQ does not quote a fee amount. Ask the Accounts Office to confirm an individual balance or possible late-fee waiver."},
+      "kn": {"title": "ಶುಲ್ಕದ ಕೊನೆಯ ದಿನಾಂಕ ಮತ್ತು ಬಾಕಿ", "question": "ಶುಲ್ಕದ ಬಾಕಿ ಅಥವಾ ಪಾವತಿ ಕೊನೆಯ ದಿನಾಂಕವನ್ನು ಹೇಗೆ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಲಿ?", "answer": "ನಿಮ್ಮ ಕಾರ್ಯಕ್ರಮ ಮತ್ತು ಅವಧಿಗೆ ವಿದ್ಯಾರ್ಥಿ ಪೋರ್ಟಲ್ ಹಾಗೂ ಇತ್ತೀಚಿನ ಅಧಿಕೃತ ಶುಲ್ಕ ಪ್ರಕಟಣೆಯನ್ನು ಪರಿಶೀಲಿಸಿ. ಮೊತ್ತ, ದಿನಾಂಕ ಮತ್ತು ವಿಳಂಬ ಶುಲ್ಕದ ನಿಯಮಗಳು ಬದಲಾಗಬಹುದು; ಆದ್ದರಿಂದ ಈ ಪ್ರಾತ್ಯಕ್ಷಿಕೆ FAQ ಶುಲ್ಕದ ಮೊತ್ತವನ್ನು ನೀಡುವುದಿಲ್ಲ. ವೈಯಕ್ತಿಕ ಬಾಕಿ ಅಥವಾ ವಿಳಂಬ ಶುಲ್ಕ ವಿನಾಯಿತಿಗಾಗಿ ಲೆಕ್ಕಪತ್ರ ಕಚೇರಿಯನ್ನು ಕೇಳಿ."},
+      "hi": {"title": "फीस की अंतिम तिथि और बकाया", "question": "फीस बकाया या भुगतान की अंतिम तिथि कैसे सुनिश्चित करूँ?", "answer": "अपने कार्यक्रम और अवधि के लिए छात्र पोर्टल तथा नवीनतम आधिकारिक फीस सूचना देखें। राशि, देय तिथि और विलंब शुल्क के नियम बदल सकते हैं, इसलिए यह प्रदर्शन FAQ फीस राशि नहीं बताता। व्यक्तिगत बकाया या विलंब शुल्क में संभावित छूट की पुष्टि लेखा कार्यालय से करें।"}
+    },
+    "source": "Demonstration College Fee Payment Guidelines (sample)",
+    "reference": "fees_deadline_balance",
+    "verified": true
+  },
+  {
+    "id": "faq_010",
+    "category": "hostel",
+    "title": "Hostel application and allocation",
+    "question": "How do I apply for a hostel room?",
+    "answer": "Follow the current hostel application notice and submit the required form and documents by the stated deadline. Room allocation depends on the college's published eligibility rules and availability; submitting an application does not guarantee a room. Contact the Hostel Office for the current process.",
+    "keywords": ["hostel", "accommodation", "room application", "ವಿದ್ಯಾರ್ಥಿನಿಲಯ", "ವಸತಿ", "ಕೊಠಡಿ ಅರ್ಜಿ", "छात्रावास", "आवास", "कमरे का आवेदन"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Hostel application and allocation", "question": "How do I apply for a hostel room?", "answer": "Follow the current hostel application notice and submit the required form and documents by the stated deadline. Room allocation depends on the college's published eligibility rules and availability; submitting an application does not guarantee a room. Contact the Hostel Office for the current process."},
+      "kn": {"title": "ವಿದ್ಯಾರ್ಥಿನಿಲಯ ಅರ್ಜಿ ಮತ್ತು ಹಂಚಿಕೆ", "question": "ವಿದ್ಯಾರ್ಥಿನಿಲಯದ ಕೊಠಡಿಗೆ ಹೇಗೆ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು?", "answer": "ಪ್ರಸ್ತುತ ವಿದ್ಯಾರ್ಥಿನಿಲಯ ಅರ್ಜಿ ಪ್ರಕಟಣೆಯನ್ನು ಅನುಸರಿಸಿ, ಅಗತ್ಯ ನಮೂನೆ ಮತ್ತು ದಾಖಲೆಗಳನ್ನು ಸೂಚಿಸಿದ ಕೊನೆಯ ದಿನಾಂಕದೊಳಗೆ ಸಲ್ಲಿಸಿ. ಕೊಠಡಿ ಹಂಚಿಕೆ ಪ್ರಕಟಿತ ಅರ್ಹತಾ ನಿಯಮಗಳು ಮತ್ತು ಲಭ್ಯತೆಯ ಮೇಲೆ ಅವಲಂಬಿತವಾಗಿದೆ; ಅರ್ಜಿ ಸಲ್ಲಿಸಿದರೆ ಕೊಠಡಿ ಖಚಿತವಲ್ಲ. ಪ್ರಸ್ತುತ ಪ್ರಕ್ರಿಯೆಗೆ ವಿದ್ಯಾರ್ಥಿನಿಲಯ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."},
+      "hi": {"title": "छात्रावास आवेदन और आवंटन", "question": "छात्रावास के कमरे के लिए आवेदन कैसे करें?", "answer": "वर्तमान छात्रावास आवेदन सूचना का पालन करें और आवश्यक फॉर्म तथा दस्तावेज़ निर्धारित अंतिम तिथि तक जमा करें। कमरा आवंटन प्रकाशित पात्रता नियमों और उपलब्धता पर निर्भर है; आवेदन करने से कमरा सुनिश्चित नहीं होता। वर्तमान प्रक्रिया के लिए छात्रावास कार्यालय से संपर्क करें।"}
+    },
+    "source": "Demonstration College Hostel Guidelines (sample)",
+    "reference": "hostel_application",
+    "verified": true
+  },
+  {
+    "id": "faq_011",
+    "category": "hostel",
+    "title": "Hostel maintenance and urgent concerns",
+    "question": "How do I report a hostel maintenance problem?",
+    "answer": "Report routine repairs through the hostel maintenance register or the official facility request channel, including the room and a clear description. For an immediate safety concern, contact the hostel warden or campus security directly rather than waiting for a routine request to be processed.",
+    "keywords": ["hostel maintenance", "hostel complaint", "repair", "warden", "ವಿದ್ಯಾರ್ಥಿನಿಲಯ ದುರಸ್ತಿ", "ವಾರ್ಡನ್", "छात्रावास मरम्मत", "शिकायत", "वार्डन"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Hostel maintenance and urgent concerns", "question": "How do I report a hostel maintenance problem?", "answer": "Report routine repairs through the hostel maintenance register or the official facility request channel, including the room and a clear description. For an immediate safety concern, contact the hostel warden or campus security directly rather than waiting for a routine request to be processed."},
+      "kn": {"title": "ವಿದ್ಯಾರ್ಥಿನಿಲಯ ದುರಸ್ತಿ ಮತ್ತು ತುರ್ತು ಸಮಸ್ಯೆಗಳು", "question": "ವಿದ್ಯಾರ್ಥಿನಿಲಯದ ದುರಸ್ತಿ ಸಮಸ್ಯೆಯನ್ನು ಹೇಗೆ ವರದಿ ಮಾಡಬೇಕು?", "answer": "ಸಾಮಾನ್ಯ ದುರಸ್ತಿಗಾಗಿ ಕೊಠಡಿ ವಿವರ ಮತ್ತು ಸ್ಪಷ್ಟ ವಿವರಣೆಯೊಂದಿಗೆ ವಿದ್ಯಾರ್ಥಿನಿಲಯ ದುರಸ್ತಿ ಪುಸ್ತಕ ಅಥವಾ ಅಧಿಕೃತ ಸೌಲಭ್ಯ ವಿನಂತಿ ಮಾರ್ಗದಲ್ಲಿ ವರದಿ ಮಾಡಿ. ತಕ್ಷಣದ ಸುರಕ್ಷತಾ ಸಮಸ್ಯೆಯಿದ್ದರೆ ಸಾಮಾನ್ಯ ವಿನಂತಿಗಾಗಿ ಕಾಯದೆ ವಾರ್ಡನ್ ಅಥವಾ ಕ್ಯಾಂಪಸ್ ಭದ್ರತೆಯನ್ನು ನೇರವಾಗಿ ಸಂಪರ್ಕಿಸಿ."},
+      "hi": {"title": "छात्रावास मरम्मत और तात्कालिक समस्याएँ", "question": "छात्रावास की मरम्मत समस्या कैसे बताएँ?", "answer": "सामान्य मरम्मत के लिए कमरे का विवरण और स्पष्ट जानकारी छात्रावास रखरखाव रजिस्टर या आधिकारिक सुविधा अनुरोध माध्यम में दें। तत्काल सुरक्षा चिंता हो तो सामान्य अनुरोध की प्रतीक्षा करने के बजाय वार्डन या कैंपस सुरक्षा से सीधे संपर्क करें।"}
+    },
+    "source": "Demonstration College Hostel Guidelines (sample)",
+    "reference": "hostel_maintenance",
+    "verified": true
+  },
+  {
+    "id": "faq_012",
+    "category": "admission",
+    "title": "Admission eligibility and applications",
+    "question": "How do I check admission eligibility and apply?",
+    "answer": "Check the current official prospectus for the program's eligibility, required documents, selection process, and application dates. Submit an application only through the admission channel listed by the college. Requirements can change between intakes, so confirm the current notice with the Admissions Office.",
+    "keywords": ["admission", "eligibility", "apply", "prospectus", "ಪ್ರವೇಶ", "ಅರ್ಹತೆ", "ಅರ್ಜಿ", "प्रवेश", "पात्रता", "आवेदन"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Admission eligibility and applications", "question": "How do I check admission eligibility and apply?", "answer": "Check the current official prospectus for the program's eligibility, required documents, selection process, and application dates. Submit an application only through the admission channel listed by the college. Requirements can change between intakes, so confirm the current notice with the Admissions Office."},
+      "kn": {"title": "ಪ್ರವೇಶ ಅರ್ಹತೆ ಮತ್ತು ಅರ್ಜಿ", "question": "ಪ್ರವೇಶ ಅರ್ಹತೆಯನ್ನು ಹೇಗೆ ಪರಿಶೀಲಿಸಿ ಅರ್ಜಿ ಸಲ್ಲಿಸಬೇಕು?", "answer": "ಕಾರ್ಯಕ್ರಮದ ಅರ್ಹತೆ, ಅಗತ್ಯ ದಾಖಲೆಗಳು, ಆಯ್ಕೆ ಪ್ರಕ್ರಿಯೆ ಮತ್ತು ಅರ್ಜಿ ದಿನಾಂಕಗಳಿಗಾಗಿ ಪ್ರಸ್ತುತ ಅಧಿಕೃತ ಮಾಹಿತಿಪುಸ್ತಕವನ್ನು ಪರಿಶೀಲಿಸಿ. ಕಾಲೇಜು ಸೂಚಿಸಿರುವ ಪ್ರವೇಶ ಮಾರ್ಗದ ಮೂಲಕವೇ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ. ಪ್ರವೇಶ ಅವಧಿಗಳ ನಡುವೆ ನಿಯಮಗಳು ಬದಲಾಗಬಹುದು; ಪ್ರಸ್ತುತ ಪ್ರಕಟಣೆಯನ್ನು ಪ್ರವೇಶ ಕಚೇರಿಯಲ್ಲಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."},
+      "hi": {"title": "प्रवेश पात्रता और आवेदन", "question": "प्रवेश पात्रता कैसे जाँचें और आवेदन कैसे करें?", "answer": "कार्यक्रम की पात्रता, आवश्यक दस्तावेज़, चयन प्रक्रिया और आवेदन तारीखों के लिए वर्तमान आधिकारिक विवरणिका देखें। आवेदन केवल कॉलेज द्वारा बताए गए प्रवेश माध्यम से जमा करें। प्रवेश सत्रों के बीच आवश्यकताएँ बदल सकती हैं, इसलिए वर्तमान सूचना प्रवेश कार्यालय से सुनिश्चित करें।"}
+    },
+    "source": "Demonstration College Admissions Guidelines (sample)",
+    "reference": "admission_eligibility_application",
+    "verified": true
+  },
+  {
+    "id": "faq_013",
+    "category": "admission",
+    "title": "Admission document verification",
+    "question": "Which documents should I bring for admission verification?",
+    "answer": "Use the document checklist in the current program-specific admission notice. Typical checklists may ask for proof of identity, prior academic records, photographs, and category or eligibility documents where applicable, but the official notice is authoritative. Contact the Admissions Office before travelling if a document is unavailable.",
+    "keywords": ["admission documents", "document verification", "certificate", "ಪ್ರವೇಶ ದಾಖಲೆಗಳು", "ದಾಖಲೆ ಪರಿಶೀಲನೆ", "ಪ್ರಮಾಣಪತ್ರ", "प्रवेश दस्तावेज़", "दस्तावेज़ सत्यापन", "प्रमाणपत्र"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Admission document verification", "question": "Which documents should I bring for admission verification?", "answer": "Use the document checklist in the current program-specific admission notice. Typical checklists may ask for proof of identity, prior academic records, photographs, and category or eligibility documents where applicable, but the official notice is authoritative. Contact the Admissions Office before travelling if a document is unavailable."},
+      "kn": {"title": "ಪ್ರವೇಶ ದಾಖಲೆ ಪರಿಶೀಲನೆ", "question": "ಪ್ರವೇಶ ಪರಿಶೀಲನೆಗೆ ಯಾವ ದಾಖಲೆಗಳನ್ನು ತರಬೇಕು?", "answer": "ಪ್ರಸ್ತುತ ಕಾರ್ಯಕ್ರಮ-ನಿರ್ದಿಷ್ಟ ಪ್ರವೇಶ ಪ್ರಕಟಣೆಯಲ್ಲಿರುವ ದಾಖಲೆ ಪಟ್ಟಿಯನ್ನು ಬಳಸಿ. ಸಾಮಾನ್ಯವಾಗಿ ಗುರುತಿನ ಪುರಾವೆ, ಹಿಂದಿನ ಶೈಕ್ಷಣಿಕ ದಾಖಲೆಗಳು, ಫೋಟೋಗಳು ಮತ್ತು ಅನ್ವಯಿಸಿದರೆ ವರ್ಗ ಅಥವಾ ಅರ್ಹತಾ ದಾಖಲೆಗಳನ್ನು ಕೇಳಬಹುದು; ಅಧಿಕೃತ ಪ್ರಕಟಣೆಯೇ ಅಂತಿಮ. ಯಾವುದೇ ದಾಖಲೆ ಲಭ್ಯವಿಲ್ಲದಿದ್ದರೆ ಪ್ರಯಾಣಿಸುವ ಮೊದಲು ಪ್ರವೇಶ ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಿ."},
+      "hi": {"title": "प्रवेश दस्तावेज़ सत्यापन", "question": "प्रवेश सत्यापन के लिए कौन-से दस्तावेज़ लाऊँ?", "answer": "वर्तमान कार्यक्रम-विशिष्ट प्रवेश सूचना में दी गई दस्तावेज़ सूची का उपयोग करें। सामान्य सूची में पहचान प्रमाण, पिछला शैक्षणिक रिकॉर्ड, फोटो और जहाँ लागू हो श्रेणी या पात्रता दस्तावेज़ माँगे जा सकते हैं; आधिकारिक सूचना ही मान्य है। कोई दस्तावेज़ उपलब्ध न हो तो आने से पहले प्रवेश कार्यालय से संपर्क करें।"}
+    },
+    "source": "Demonstration College Admissions Guidelines (sample)",
+    "reference": "admission_document_checklist",
+    "verified": true
+  },
+  {
+    "id": "faq_014",
+    "category": "college_contacts",
+    "title": "Finding the right college office",
+    "question": "Which college office should I contact for my issue?",
+    "answer": "Use the official college directory to find the office responsible for your request: the Examination Cell for exams, Accounts Office for fees, Scholarship Office for aid, Hostel Office for residence, and Admissions Office for applications. If you are unsure, start with the Registrar or student service desk and ask to be routed.",
+    "keywords": ["college contact", "office", "who to contact", "directory", "ಸಂಪರ್ಕ", "ಕಚೇರಿ", "ಯಾರನ್ನು ಸಂಪರ್ಕಿಸಬೇಕು", "संपर्क", "कार्यालय", "किससे संपर्क करें"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Finding the right college office", "question": "Which college office should I contact for my issue?", "answer": "Use the official college directory to find the office responsible for your request: the Examination Cell for exams, Accounts Office for fees, Scholarship Office for aid, Hostel Office for residence, and Admissions Office for applications. If you are unsure, start with the Registrar or student service desk and ask to be routed."},
+      "kn": {"title": "ಸರಿಯಾದ ಕಾಲೇಜು ಕಚೇರಿಯನ್ನು ಹುಡುಕುವುದು", "question": "ನನ್ನ ಸಮಸ್ಯೆಗೆ ಯಾವ ಕಾಲೇಜು ಕಚೇರಿಯನ್ನು ಸಂಪರ್ಕಿಸಬೇಕು?", "answer": "ನಿಮ್ಮ ವಿನಂತಿಗೆ ಸಂಬಂಧಿಸಿದ ಕಚೇರಿಯನ್ನು ಅಧಿಕೃತ ಕಾಲೇಜು ಸಂಪರ್ಕ ಪಟ್ಟಿಯಲ್ಲಿ ಹುಡುಕಿ: ಪರೀಕ್ಷೆಗೆ ಪರೀಕ್ಷಾ ವಿಭಾಗ, ಶುಲ್ಕಕ್ಕೆ ಲೆಕ್ಕಪತ್ರ ಕಚೇರಿ, ನೆರವಿಗೆ ವಿದ್ಯಾರ್ಥಿವೇತನ ಕಚೇರಿ, ವಸತಿಗೆ ವಿದ್ಯಾರ್ಥಿನಿಲಯ ಕಚೇರಿ ಮತ್ತು ಅರ್ಜಿಗಳಿಗೆ ಪ್ರವೇಶ ಕಚೇರಿ. ಖಚಿತವಿಲ್ಲದಿದ್ದರೆ ರಿಜಿಸ್ಟ್ರಾರ್ ಅಥವಾ ವಿದ್ಯಾರ್ಥಿ ಸೇವಾ ಕೇಂದ್ರದಿಂದ ಮಾರ್ಗದರ್ಶನ ಕೇಳಿ."},
+      "hi": {"title": "सही कॉलेज कार्यालय ढूँढ़ना", "question": "अपनी समस्या के लिए किस कॉलेज कार्यालय से संपर्क करूँ?", "answer": "अपनी आवश्यकता से संबंधित कार्यालय आधिकारिक कॉलेज निर्देशिका में देखें: परीक्षा के लिए परीक्षा विभाग, फीस के लिए लेखा कार्यालय, सहायता के लिए छात्रवृत्ति कार्यालय, आवास के लिए छात्रावास कार्यालय और आवेदन के लिए प्रवेश कार्यालय। निश्चित न हों तो रजिस्ट्रार या छात्र सेवा केंद्र से मार्गदर्शन लें।"}
+    },
+    "source": "Demonstration College Contact Directory (sample)",
+    "reference": "college_contact_routing",
+    "verified": true
+  },
+  {
+    "id": "faq_015",
+    "category": "college_contacts",
+    "title": "Official contact details and office hours",
+    "question": "Where can I find verified contact details and office hours?",
+    "answer": "Refer to the latest official college website, campus directory, or notice for department email addresses, phone numbers, and office hours. Contact details and schedules may change; this demonstration knowledge base intentionally does not invent real contact information. If the directory is unavailable, ask the student service desk to confirm the current details.",
+    "keywords": ["contact details", "email", "phone number", "office hours", "ಸಂಪರ್ಕ ವಿವರ", "ಇಮೇಲ್", "ದೂರವಾಣಿ", "ಕಚೇರಿ ಸಮಯ", "संपर्क विवरण", "ईमेल", "फोन नंबर", "कार्यालय समय"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Official contact details and office hours", "question": "Where can I find verified contact details and office hours?", "answer": "Refer to the latest official college website, campus directory, or notice for department email addresses, phone numbers, and office hours. Contact details and schedules may change; this demonstration knowledge base intentionally does not invent real contact information. If the directory is unavailable, ask the student service desk to confirm the current details."},
+      "kn": {"title": "ಅಧಿಕೃತ ಸಂಪರ್ಕ ವಿವರ ಮತ್ತು ಕಚೇರಿ ಸಮಯ", "question": "ಪರಿಶೀಲಿತ ಸಂಪರ್ಕ ವಿವರ ಮತ್ತು ಕಚೇರಿ ಸಮಯ ಎಲ್ಲಿ ಸಿಗುತ್ತದೆ?", "answer": "ವಿಭಾಗದ ಇಮೇಲ್, ದೂರವಾಣಿ ಸಂಖ್ಯೆ ಮತ್ತು ಕಚೇರಿ ಸಮಯಕ್ಕಾಗಿ ಇತ್ತೀಚಿನ ಅಧಿಕೃತ ಕಾಲೇಜು ವೆಬ್‌ಸೈಟ್, ಕ್ಯಾಂಪಸ್ ಸಂಪರ್ಕ ಪಟ್ಟಿ ಅಥವಾ ಪ್ರಕಟಣೆಯನ್ನು ನೋಡಿ. ವಿವರಗಳು ಮತ್ತು ವೇಳಾಪಟ್ಟಿ ಬದಲಾಗಬಹುದು; ಈ ಪ್ರಾತ್ಯಕ್ಷಿಕೆ ಜ್ಞಾನಕೋಶವು ನೈಜ ಸಂಪರ್ಕ ಮಾಹಿತಿಯನ್ನು ಕಲ್ಪಿಸುವುದಿಲ್ಲ. ಪಟ್ಟಿ ಲಭ್ಯವಿಲ್ಲದಿದ್ದರೆ ವಿದ್ಯಾರ್ಥಿ ಸೇವಾ ಕೇಂದ್ರದಲ್ಲಿ ಪ್ರಸ್ತುತ ವಿವರ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ."},
+      "hi": {"title": "आधिकारिक संपर्क विवरण और कार्यालय समय", "question": "सत्यापित संपर्क विवरण और कार्यालय समय कहाँ मिलेंगे?", "answer": "विभाग के ईमेल, फोन नंबर और कार्यालय समय के लिए नवीनतम आधिकारिक कॉलेज वेबसाइट, कैंपस निर्देशिका या सूचना देखें। विवरण और समय बदल सकते हैं; यह प्रदर्शन ज्ञानकोश वास्तविक संपर्क जानकारी नहीं गढ़ता। निर्देशिका उपलब्ध न हो तो छात्र सेवा केंद्र से वर्तमान विवरण की पुष्टि करें।"}
+    },
+    "source": "Demonstration College Contact Directory (sample)",
+    "reference": "college_contact_details",
+    "verified": true
+  },
+  {
+    "id": "faq_016",
+    "category": "college_contacts",
+    "title": "Getting help when an office does not respond",
+    "question": "What should I do if I cannot reach the department?",
+    "answer": "Use the department's official contact channel during its published office hours and include your student reference, request, and any relevant ticket number. Avoid sending sensitive credentials. If there is no response after a reasonable interval, contact the Registrar or student service desk and request follow-up.",
+    "keywords": ["department not responding", "contact office", "follow up", "help desk", "ವಿಭಾಗ ಸಂಪರ್ಕ", "ಪ್ರತಿಕ್ರಿಯೆ ಇಲ್ಲ", "ಸಹಾಯ ಕೇಂದ್ರ", "विभाग से संपर्क", "जवाब नहीं", "हेल्प डेस्क"],
+    "language": "en",
+    "translations": {
+      "en": {"title": "Getting help when an office does not respond", "question": "What should I do if I cannot reach the department?", "answer": "Use the department's official contact channel during its published office hours and include your student reference, request, and any relevant ticket number. Avoid sending sensitive credentials. If there is no response after a reasonable interval, contact the Registrar or student service desk and request follow-up."},
+      "kn": {"title": "ಕಚೇರಿಯಿಂದ ಪ್ರತಿಕ್ರಿಯೆ ಸಿಗದಿದ್ದರೆ ನೆರವು", "question": "ವಿಭಾಗವನ್ನು ಸಂಪರ್ಕಿಸಲು ಸಾಧ್ಯವಾಗದಿದ್ದರೆ ಏನು ಮಾಡಬೇಕು?", "answer": "ಪ್ರಕಟಿತ ಕಚೇರಿ ಸಮಯದಲ್ಲಿ ವಿಭಾಗದ ಅಧಿಕೃತ ಸಂಪರ್ಕ ಮಾರ್ಗ ಬಳಸಿ; ನಿಮ್ಮ ವಿದ್ಯಾರ್ಥಿ ಉಲ್ಲೇಖ, ವಿನಂತಿ ಮತ್ತು ಸಂಬಂಧಿತ ಟಿಕೆಟ್ ಸಂಖ್ಯೆಯನ್ನು ಸೇರಿಸಿ. ಗೌಪ್ಯ ಪ್ರವೇಶ ಮಾಹಿತಿಯನ್ನು ಕಳುಹಿಸಬೇಡಿ. ಸೂಕ್ತ ಸಮಯದ ಬಳಿಕವೂ ಪ್ರತಿಕ್ರಿಯೆ ಇಲ್ಲದಿದ್ದರೆ ರಿಜಿಸ್ಟ್ರಾರ್ ಅಥವಾ ವಿದ್ಯಾರ್ಥಿ ಸೇವಾ ಕೇಂದ್ರವನ್ನು ಸಂಪರ್ಕಿಸಿ ಮುಂದಿನ ಕ್ರಮ ಕೇಳಿ."},
+      "hi": {"title": "कार्यालय से उत्तर न मिलने पर सहायता", "question": "विभाग से संपर्क न हो पाए तो क्या करूँ?", "answer": "प्रकाशित कार्यालय समय में विभाग के आधिकारिक संपर्क माध्यम का उपयोग करें और अपना छात्र संदर्भ, अनुरोध तथा संबंधित टिकट संख्या दें। गोपनीय लॉगिन जानकारी न भेजें। उचित समय के बाद भी उत्तर न मिले तो रजिस्ट्रार या छात्र सेवा केंद्र से संपर्क करके अनुवर्ती कार्रवाई माँगें।"}
+    },
+    "source": "Demonstration College Contact Directory (sample)",
+    "reference": "college_contact_follow_up",
+    "verified": true
+  }
+]
