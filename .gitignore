@@ -17,6 +17,7 @@ __pycache__/
 !.env.example
 
 # Local SQLite databases
+database/resolvex.db
 *.db
 *.sqlite
 *.sqlite3
