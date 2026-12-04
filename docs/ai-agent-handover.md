@@ -47,7 +47,7 @@ Copy `ai-agent/.env.example` to `ai-agent/.env` (never commit `.env`):
 | Variable | Default | Description |
 |---|---|---|
 | `LLM_PROVIDER` | `gemini` | Active provider registered in `ai-agent/llm.py` |
-| `LLM_MODEL` | `gemini-2.5-flash` | Model ID passed to the provider SDK *(see Known Limitations: use `gemini-3.5-flash-lite` or `gemini-3.5-flash` for keys where 2.5 models are retired)* |
+| `LLM_MODEL` | `gemini-3.5-flash-lite` | Model ID passed to the provider SDK *(active default; `gemini-3.5-flash` also works on newer keys where 2.5 models are retired)* |
 | `LLM_API_KEY` | `""` | Provider API key |
 | `GEMINI_API_KEY` | `""` | Fallback API key used when `LLM_PROVIDER=gemini` and `LLM_API_KEY` is blank |
 | `LLM_TIMEOUT_SECONDS` | `30.0` | HTTP request timeout in seconds (converted to ms for `google-genai`) |

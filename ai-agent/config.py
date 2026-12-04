@@ -10,7 +10,7 @@ AI_AGENT_DIR = Path(__file__).resolve().parent
 ENV_PATH = AI_AGENT_DIR / ".env"
 
 DEFAULT_LLM_PROVIDER = "gemini"
-DEFAULT_LLM_MODEL = "gemini-2.5-flash"
+DEFAULT_LLM_MODEL = "gemini-3.5-flash-lite"
 DEFAULT_LLM_TIMEOUT_SECONDS = 30.0
 DEFAULT_LLM_MAX_RETRIES = 1
 

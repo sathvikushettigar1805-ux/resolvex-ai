@@ -24,7 +24,7 @@ class TestPhase5LLMPipeline(unittest.TestCase):
             os.environ,
             {
                 "LLM_PROVIDER": "gemini",
-                "LLM_MODEL": "gemini-2.5-flash",
+                "LLM_MODEL": "gemini-3.5-flash-lite",
                 "LLM_API_KEY": "",
                 "GEMINI_API_KEY": "test-gemini-key",
             },
@@ -32,7 +32,7 @@ class TestPhase5LLMPipeline(unittest.TestCase):
         ):
             cfg = config.get_llm_config()
             self.assertEqual(cfg.provider, "gemini")
-            self.assertEqual(cfg.model, "gemini-2.5-flash")
+            self.assertEqual(cfg.model, "gemini-3.5-flash-lite")
             self.assertEqual(cfg.api_key, "test-gemini-key")
 
     def test_llm_missing_key_and_unsupported_provider_raise_llm_error(self) -> None:
@@ -40,7 +40,7 @@ class TestPhase5LLMPipeline(unittest.TestCase):
             llm.call_llm(
                 "sys",
                 "usr",
-                config=config.LLMConfig(provider="gemini", model="gemini-2.5-flash", api_key=""),
+                config=config.LLMConfig(provider="gemini", model="gemini-3.5-flash-lite", api_key=""),
             )
 
         with self.assertRaises(llm.LLMError):
