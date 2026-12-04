@@ -87,9 +87,12 @@ class ChatRequest(StrictSchema):
     """Incoming payload for POST /api/chat."""
 
     message: str = Field(..., description="User's service request message.")
-    language: Language = Field(
-        default=Language.EN,
-        description="Requested response language (en, kn, or hi).",
+    language: Optional[Language] = Field(
+        default=None,
+        description=(
+            "Optional response language (en, kn, or hi). "
+            "When omitted or null, the AI agent detects the language automatically."
+        ),
     )
     conversation_id: Optional[int] = Field(
         default=None,
@@ -104,7 +107,9 @@ class ChatRequest(StrictSchema):
 
     @field_validator("language", mode="before")
     @classmethod
-    def validate_language(cls, value: object) -> Language:
+    def validate_language(cls, value: object) -> Optional[Language]:
+        if value is None:
+            return None
         return validate_language_code(value)
 
     @field_validator("conversation_id", mode="before")
