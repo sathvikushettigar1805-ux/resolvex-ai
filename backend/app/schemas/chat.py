@@ -31,8 +31,6 @@ class ChatStatus(str, Enum):
 
 def validate_non_empty_text(value: str, field_label: str) -> str:
     """Ensure required text fields are not empty or whitespace-only."""
-    if not isinstance(value, str):
-        raise ValueError(f"{field_label} must be a string.")
     cleaned = value.strip()
     if not cleaned:
         raise ValueError(f"{field_label} must not be empty.")
@@ -53,6 +51,19 @@ def validate_language_code(value: object) -> Language:
     raise ValueError(
         f"Unsupported language '{value}'. Supported values are: {supported}."
     )
+
+
+def validate_integer_input(value: object, field_label: str) -> object:
+    """Reject booleans, floats, and strings before Pydantic integer coercion."""
+    if value is None:
+        return None
+    if isinstance(value, bool):
+        raise ValueError(f"{field_label} must be an integer, not a boolean.")
+    if isinstance(value, float):
+        raise ValueError(f"{field_label} must be an integer, not a float.")
+    if not isinstance(value, int):
+        raise ValueError(f"{field_label} must be an integer.")
+    return value
 
 
 class SourceReference(StrictSchema):
@@ -80,9 +91,10 @@ class ChatRequest(StrictSchema):
         default=Language.EN,
         description="Requested response language (en, kn, or hi).",
     )
-    conversation_id: Optional[str] = Field(
+    conversation_id: Optional[int] = Field(
         default=None,
-        description="Existing conversation ID, or null to start a new conversation.",
+        gt=0,
+        description="Existing conversation ID (positive integer), or null to start a new conversation.",
     )
 
     @field_validator("message")
@@ -95,18 +107,20 @@ class ChatRequest(StrictSchema):
     def validate_language(cls, value: object) -> Language:
         return validate_language_code(value)
 
-    @field_validator("conversation_id")
+    @field_validator("conversation_id", mode="before")
     @classmethod
-    def validate_conversation_id(cls, value: Optional[str]) -> Optional[str]:
-        if value is None:
-            return None
-        return validate_non_empty_text(value, "Conversation ID")
+    def validate_conversation_id(cls, value: object) -> object:
+        return validate_integer_input(value, "Conversation ID")
 
 
 class ChatResponse(StrictSchema):
     """Response payload returned by POST /api/chat."""
 
-    conversation_id: str = Field(..., description="Identifier for the conversation.")
+    conversation_id: int = Field(
+        ...,
+        gt=0,
+        description="Positive integer identifier for the conversation.",
+    )
     reply: str = Field(..., description="Assistant reply in the requested language.")
     language: Language = Field(..., description="Language code of the reply.")
     intent: str = Field(..., description="Detected service intent label.")
@@ -119,15 +133,16 @@ class ChatResponse(StrictSchema):
         default=False,
         description="Whether the issue requires escalation to human staff.",
     )
-    ticket_id: Optional[str] = Field(
+    ticket_id: Optional[int] = Field(
         default=None,
-        description="Linked ticket identifier if a ticket was created, otherwise null.",
+        gt=0,
+        description="Linked positive integer ticket identifier if a ticket was created, otherwise null.",
     )
 
-    @field_validator("conversation_id")
+    @field_validator("conversation_id", mode="before")
     @classmethod
-    def validate_conversation_id(cls, value: str) -> str:
-        return validate_non_empty_text(value, "Conversation ID")
+    def validate_conversation_id(cls, value: object) -> object:
+        return validate_integer_input(value, "Conversation ID")
 
     @field_validator("reply")
     @classmethod
@@ -144,9 +159,7 @@ class ChatResponse(StrictSchema):
     def validate_language(cls, value: object) -> Language:
         return validate_language_code(value)
 
-    @field_validator("ticket_id")
+    @field_validator("ticket_id", mode="before")
     @classmethod
-    def validate_ticket_id(cls, value: Optional[str]) -> Optional[str]:
-        if value is None:
-            return None
-        return validate_non_empty_text(value, "Ticket ID")
+    def validate_ticket_id(cls, value: object) -> object:
+        return validate_integer_input(value, "Ticket ID")
