@@ -1,0 +1,5 @@
+# Keep AI agent virtual environment and secrets out of git without editing root .gitignore.
+venv/
+.env
+__pycache__/
+*.py[cod]
