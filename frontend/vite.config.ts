@@ -1,19 +1,15 @@
-import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
+import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
-import path from 'node:path'
-import { fileURLToPath } from 'node:url'
 
-const srcPath = fileURLToPath(new URL('./src', import.meta.url))
-
+// https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  resolve: {
-    alias: {
-      '@': srcPath,
+  server: {
+    proxy: {
+      '/api': 'http://127.0.0.1:8010',
     },
   },
-  // Local production preview proxies /api to the FastAPI server.
   preview: {
     allowedHosts: ['.trycloudflare.com'],
     proxy: {
