@@ -28,7 +28,7 @@ export function TicketPage() {
 
   // New Ticket Form State
   const [newSummary, setNewSummary] = useState('')
-  const [newCategory, setNewCategory] = useState('IT Support')
+  const [newCategory, setNewCategory] = useState('Examination')
   const [newPriority, setNewPriority] = useState('Medium')
   const [newDescription, setNewDescription] = useState('')
   const [isSubmitting, setIsSubmitting] = useState(false)
@@ -267,10 +267,13 @@ export function TicketPage() {
                     onChange={(e) => setNewCategory(e.target.value)}
                     className="input"
                   >
-                    <option value="IT Support">IT Support</option>
-                    <option value="Academic">Academic</option>
-                    <option value="Facilities">Facilities</option>
-                    <option value="Hostel & Mess">Hostel & Mess</option>
+                    <option value="Examination">Examination</option>
+                    <option value="Scholarship">Scholarship</option>
+                    <option value="Attendance">Attendance</option>
+                    <option value="Fees">Fees</option>
+                    <option value="Hostel">Hostel</option>
+                    <option value="Admission">Admission</option>
+                    <option value="College Contacts">College Contacts</option>
                   </select>
                 </div>
                 <div>

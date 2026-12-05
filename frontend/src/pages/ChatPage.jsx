@@ -21,9 +21,7 @@ import {
 const LANGUAGES = [
   { code: 'English', label: 'English', native: 'English' },
   { code: 'Kannada', label: 'Kannada', native: 'ಕನ್ನಡ' },
-  { code: 'Hindi', label: 'Hindi', native: 'हिन्दी' },
-  { code: 'Tamil', label: 'Tamil', native: 'தமிழ்' },
-  { code: 'Telugu', label: 'Telugu', native: 'తెలుగు' }
+  { code: 'Hindi', label: 'Hindi', native: 'हिन्दी' }
 ]
 
 const QUICK_PROMPTS = [
@@ -38,7 +36,7 @@ export function ChatPage() {
     {
       id: 'msg-welcome',
       sender: 'ai',
-      text: "Hello! I'm ResolveX, your AI-powered multilingual support assistant. How can I help you with campus services today? You can ask in English, Kannada, Hindi, Tamil, or Telugu.",
+      text: "Hello! I'm ResolveX, your AI-powered multilingual support assistant. How can I help you with campus services today? You can ask in English, Kannada, or Hindi.",
       timestamp: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }),
       language: 'English',
       confidence: 0.99,
@@ -79,8 +77,7 @@ export function ChatPage() {
     try {
       const response = await api.sendChatMessage({
         message: text.trim(),
-        language: selectedLanguage,
-        conversationId: 'conv-session-01'
+        language: selectedLanguage
       })
 
       const aiMsg = {
@@ -220,7 +217,7 @@ export function ChatPage() {
                     ))}
                     {msg.escalated && (
                       <Badge variant="danger" className="text-[10px]" icon={AlertTriangle}>
-                        Escalated to Staff ({msg.ticketId})
+                        Escalated to Staff {msg.ticketId ? `(Ticket #${msg.ticketId})` : '(ticket pending)'}
                       </Badge>
                     )}
                   </div>

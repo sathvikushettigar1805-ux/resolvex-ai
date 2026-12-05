@@ -32,17 +32,6 @@ const EVENT_TYPES = {
   ticket_resolved: { label: 'Ticket Resolved', icon: CheckCircle2, color: 'text-accent-emerald', bg: 'bg-accent-emerald/10' }
 }
 
-const MOCK_EXTENDED_AUDIT_LOGS = [
-  { id: "LOG-1005", timestamp: "2026-12-04T14:30:15Z", event_type: "request_received", channel: "AI Assistant", detected_language: "Kannada", category: "Facilities", summary: "Student asked about vegan meal options in Central Mess 2", kb_articles_consulted: ["KB-MESS-02", "KB-MESS-04"], ai_confidence: 0.94, outcome: "grounded_response_generated", ticket_id: null },
-  { id: "LOG-1004", timestamp: "2026-12-04T10:15:22Z", event_type: "escalation_triggered", channel: "AI Assistant", detected_language: "Tamil", category: "Academic", summary: "Policy inquiry regarding grade appeal deadline extension", kb_articles_consulted: ["KB-ACA-002"], ai_confidence: 0.38, outcome: "ticket_created_and_escalated", ticket_id: "TICK-8024" },
-  { id: "LOG-1003", timestamp: "2026-12-04T09:45:00Z", event_type: "staff_response", channel: "Staff Dashboard", detected_language: "English", category: "IT Support", summary: "Network admin confirmed WiFi maintenance completion in Block C", kb_articles_consulted: [], ai_confidence: null, outcome: "ticket_resolved", ticket_id: "TICK-8021" },
-  { id: "LOG-1002", timestamp: "2026-12-04T07:12:05Z", event_type: "escalation_triggered", channel: "AI Assistant", detected_language: "Kannada", category: "Academic", summary: "Policy inquiry required human officer verification", kb_articles_consulted: ["KB-ACA-99"], ai_confidence: 0.45, outcome: "ticket_created_and_escalated", ticket_id: "TICK-8022" },
-  { id: "LOG-1001", timestamp: "2026-12-04T08:45:02Z", event_type: "request_received", channel: "AI Assistant", detected_language: "Hindi", category: "Facilities", summary: "User asked about vegan meal options in mess", kb_articles_consulted: ["KB-FAC-102", "KB-MESS-04"], ai_confidence: 0.92, outcome: "grounded_response_generated", ticket_id: null },
-  { id: "LOG-1000", timestamp: "2026-12-03T18:30:00Z", event_type: "request_received", channel: "Web Portal", detected_language: "English", category: "IT Support", summary: "Hostel WiFi disconnections in Block C", kb_articles_consulted: ["KB-IT-001"], ai_confidence: 0.88, outcome: "ticket_created", ticket_id: "TICK-8021" },
-  { id: "LOG-999", timestamp: "2026-12-03T16:20:00Z", event_type: "staff_response", channel: "Staff Dashboard", detected_language: "English", category: "IT Support", summary: "DevOps team restored transcript download service", kb_articles_consulted: [], ai_confidence: null, outcome: "ticket_resolved", ticket_id: "TICK-8019" },
-  { id: "LOG-998", timestamp: "2026-12-03T11:00:00Z", event_type: "request_received", channel: "Web Portal", detected_language: "English", category: "IT Support", summary: "Transcript download error 500 on student portal", kb_articles_consulted: ["KB-IT-002"], ai_confidence: 0.76, outcome: "ticket_created", ticket_id: "TICK-8019" }
-]
-
 export function AuditPage() {
   const [logs, setLogs] = useState([])
   const [isLoading, setIsLoading] = useState(true)
@@ -54,10 +43,9 @@ export function AuditPage() {
     async function loadLogs() {
       try {
         const data = await api.getAuditLogs()
-        // Combine with extended mock data for richer demo
-        setLogs([...data, ...MOCK_EXTENDED_AUDIT_LOGS.filter(d => !data.find(x => x.id === d.id))])
+        setLogs(data)
       } catch {
-        setLogs(MOCK_EXTENDED_AUDIT_LOGS)
+        setLogs([])
       } finally {
         setIsLoading(false)
       }

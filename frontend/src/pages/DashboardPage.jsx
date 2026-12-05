@@ -73,8 +73,8 @@ export function DashboardPage() {
           </p>
         </div>
         <div className="flex items-center gap-3">
-          <Badge variant="primary" icon={Globe}>Languages: 5 Active</Badge>
-          <Badge variant="success" icon={BookOpen}>KB Articles: 342</Badge>
+          <Badge variant="primary" icon={Globe}>Languages: 3 Active</Badge>
+          <Badge variant="success" icon={BookOpen}>KB Articles: 16</Badge>
         </div>
       </div>
 

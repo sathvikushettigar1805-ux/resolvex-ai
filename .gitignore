@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+database/resolvex.db
+
+# AI agent local environment and secrets
+ai-agent/venv/
+ai-agent/.env
+
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/dist/
+
+# Local tooling artifacts
+.playwright-mcp/

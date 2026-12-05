@@ -96,10 +96,10 @@ def validate_department_code(value: object) -> DepartmentCode:
 class TicketCreateRequest(StrictSchema):
     """Incoming payload for POST /api/tickets."""
 
-    conversation_id: int = Field(
-        ...,
+    conversation_id: Optional[int] = Field(
+        default=None,
         gt=0,
-        description="Positive integer identifier of the associated conversation.",
+        description="Optional positive integer identifier of the associated conversation.",
     )
     category: str = Field(
         ...,
@@ -117,6 +117,8 @@ class TicketCreateRequest(StrictSchema):
     @field_validator("conversation_id", mode="before")
     @classmethod
     def validate_conversation_id(cls, value: object) -> object:
+        if value is None:
+            return None
         return validate_integer_input(value, "Conversation ID")
 
     @field_validator("category")

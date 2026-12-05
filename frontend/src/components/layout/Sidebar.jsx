@@ -74,7 +74,7 @@ export function Sidebar({ currentRole }) {
           <span>System Connected</span>
         </div>
         <p className="text-[11px] text-base-500">
-          FastAPI + SQLite backend sync target: localhost:8000
+          FastAPI + SQLite backend sync target: {import.meta.env.VITE_API_HOST || 'localhost:8000'}
         </p>
       </div>
     </aside>

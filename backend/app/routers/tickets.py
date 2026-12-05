@@ -21,6 +21,7 @@ from app.schemas import (
 )
 from database.db import (
     DEFAULT_DB_PATH,
+    create_conversation,
     create_ticket,
     get_ticket_by_id,
     get_tickets,
@@ -47,8 +48,17 @@ def create_ticket_endpoint(
 ) -> TicketResponse:
     """Create a new support ticket and log a corresponding audit event."""
     try:
+        conversation_id = payload.conversation_id
+        # A ticket submitted without a conversation still needs one to satisfy the FK.
+        if conversation_id is None:
+            conversation = create_conversation(
+                preferred_language=payload.preferred_language.value,
+                db_path=db_path,
+            )
+            conversation_id = conversation["id"]
+
         ticket = create_ticket(
-            conversation_id=payload.conversation_id,
+            conversation_id=conversation_id,
             category=payload.category,
             description=payload.description,
             preferred_language=payload.preferred_language.value,
@@ -58,7 +68,7 @@ def create_ticket_endpoint(
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=(
-                f"Conversation {payload.conversation_id} does not exist. "
+                f"Conversation {conversation_id} does not exist. "
                 "A valid conversation_id is required to create a ticket."
             ),
         ) from exc
