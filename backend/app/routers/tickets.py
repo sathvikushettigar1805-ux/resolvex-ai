@@ -1,3 +1,4 @@
+
 """FastAPI routes for creating, listing, retrieving, and updating tickets."""
 
 from pathlib import Path
@@ -19,8 +20,10 @@ from app.schemas import (
     TicketUpdateRequest,
     department_code_to_db_name,
 )
+
 from database.db import (
     DEFAULT_DB_PATH,
+    create_conversation,
     create_ticket,
     get_ticket_by_id,
     get_tickets,
@@ -45,23 +48,37 @@ def create_ticket_endpoint(
     payload: TicketCreateRequest,
     db_path: Path = Depends(get_db_path),
 ) -> TicketResponse:
-    """Create a new support ticket and log a corresponding audit event."""
+    """Create a support ticket and log a corresponding audit event."""
+
     try:
+        # Reuse an existing conversation when its ID is provided.
+        # Otherwise, create a new conversation for a manually submitted ticket.
+        conversation_id = payload.conversation_id
+
+        if conversation_id is None:
+            conversation = create_conversation(
+                preferred_language=payload.preferred_language.value,
+                db_path=db_path,
+            )
+            conversation_id = conversation["id"]
+
         ticket = create_ticket(
-            conversation_id=payload.conversation_id,
+            conversation_id=conversation_id,
             category=payload.category,
             description=payload.description,
             preferred_language=payload.preferred_language.value,
             db_path=db_path,
         )
+
     except sqlite3.IntegrityError as exc:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=(
-                f"Conversation {payload.conversation_id} does not exist. "
-                "A valid conversation_id is required to create a ticket."
+                f"Conversation {conversation_id} does not exist. "
+                "Please provide a valid conversation ID."
             ),
         ) from exc
+
     except ValueError as exc:
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
@@ -69,16 +86,18 @@ def create_ticket_endpoint(
         ) from exc
 
     response = TicketResponse.from_db_record(ticket)
+
     dept_code = (
         response.assigned_department.value
         if response.assigned_department is not None
         else "unassigned"
     )
+
     log_audit_event(
         event_type="ticket_created",
         action_performed=(
-            f"Created ticket {response.ticket_id} in category '{response.category}' "
-            f"assigned to '{dept_code}'."
+            f"Created ticket {response.ticket_id} in category "
+            f"'{response.category}' assigned to '{dept_code}'."
         ),
         conversation_id=response.conversation_id,
         ticket_id=response.ticket_id,
@@ -86,6 +105,7 @@ def create_ticket_endpoint(
         outcome=f"status={response.status.value}",
         db_path=db_path,
     )
+
     return response
 
 
@@ -109,7 +129,8 @@ def list_tickets_endpoint(
     ),
     db_path: Path = Depends(get_db_path),
 ) -> TicketListResponse:
-    """Return a paginated list of tickets, optionally filtered by status."""
+    """Return a paginated list of tickets."""
+
     try:
         result = get_tickets(
             status=ticket_status.value if ticket_status is not None else None,
@@ -117,13 +138,18 @@ def list_tickets_endpoint(
             limit=limit,
             db_path=db_path,
         )
+
     except ValueError as exc:
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
             detail=str(exc),
         ) from exc
 
-    tickets = [TicketResponse.from_db_record(row) for row in result["tickets"]]
+    tickets = [
+        TicketResponse.from_db_record(row)
+        for row in result["tickets"]
+    ]
+
     return TicketListResponse(
         tickets=tickets,
         total=result["total"],
@@ -141,13 +167,16 @@ def get_ticket_endpoint(
     ),
     db_path: Path = Depends(get_db_path),
 ) -> TicketResponse:
-    """Retrieve a single ticket by its positive integer ID."""
+    """Retrieve a single ticket by its ID."""
+
     ticket = get_ticket_by_id(ticket_id, db_path=db_path)
+
     if ticket is None:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=f"Ticket {ticket_id} not found.",
         )
+
     return TicketResponse.from_db_record(ticket)
 
 
@@ -161,24 +190,32 @@ def update_ticket_endpoint(
     ),
     db_path: Path = Depends(get_db_path),
 ) -> TicketResponse:
-    """Update a ticket's status and/or assigned department and log an audit event."""
+    """Update a ticket's status or assigned department."""
+
     db_department = (
         department_code_to_db_name(payload.assigned_department)
         if payload.assigned_department is not None
         else None
     )
+
     try:
         updated = update_ticket(
             ticket_id=ticket_id,
-            status=payload.status.value if payload.status is not None else None,
+            status=(
+                payload.status.value
+                if payload.status is not None
+                else None
+            ),
             assigned_department=db_department,
             db_path=db_path,
         )
+
     except LookupError as exc:
         raise HTTPException(
             status_code=status.HTTP_404_NOT_FOUND,
             detail=str(exc),
         ) from exc
+
     except ValueError as exc:
         raise HTTPException(
             status_code=status.HTTP_400_BAD_REQUEST,
@@ -186,22 +223,32 @@ def update_ticket_endpoint(
         ) from exc
 
     response = TicketResponse.from_db_record(updated)
-    changed_parts: list[str] = []
+
+    changed_parts = []
+
     if payload.status is not None:
         changed_parts.append(f"status={response.status.value}")
-    if payload.assigned_department is not None and response.assigned_department is not None:
+
+    if (
+        payload.assigned_department is not None
+        and response.assigned_department is not None
+    ):
         changed_parts.append(
             f"assigned_department={response.assigned_department.value}"
         )
+
     changes_summary = ", ".join(changed_parts)
 
     log_audit_event(
         event_type="ticket_updated",
-        action_performed=f"Updated ticket {response.ticket_id} ({changes_summary}).",
+        action_performed=(
+            f"Updated ticket {response.ticket_id} ({changes_summary})."
+        ),
         conversation_id=response.conversation_id,
         ticket_id=response.ticket_id,
         escalation_event=(response.status == TicketStatus.ESCALATED),
         outcome=changes_summary,
         db_path=db_path,
     )
+
     return response
