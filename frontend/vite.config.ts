@@ -13,4 +13,11 @@ export default defineConfig({
       '@': srcPath,
     },
   },
+  // Local production preview proxies /api to the FastAPI server.
+  preview: {
+    allowedHosts: ['.trycloudflare.com'],
+    proxy: {
+      '/api': 'http://127.0.0.1:8010',
+    },
+  },
 })
